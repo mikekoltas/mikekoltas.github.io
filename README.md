@@ -1,43 +1,28 @@
-# Astro Starter Kit: Minimal
+# Site Name
 
-```sh
-npm create astro@latest -- --template minimal
-```
+A small directory of open source tools for creators and one-person businesses, organised by the job you want done.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+This README is a short version. The full guide (adding tools, publishing, tokens, deploying, fixing problems) comes in Phase 4.
 
-## 🚀 Project Structure
+## Commands
 
-Inside of your Astro project, you'll see the following folders and files:
+Run these from this folder.
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+| What you want | Command |
+|---|---|
+| Look at the site on your computer (drafts visible) | `npm run dev` then open http://localhost:4321 |
+| Build the public site (drafts left out) | `npm run build` |
+| Build and view a copy with drafts visible | `npm run preview:drafts` |
+| Run every check | `npm run check` |
+| Refresh star counts from GitHub | `npm run refresh` |
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Where things are
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+- `site.config.ts`: the site's name, tagline and address.
+- `src/content/repos/`: one file per tool, written by people.
+- `src/content/use-cases/`: one file per job.
+- `data/github/`: numbers fetched from GitHub. Never edit these by hand.
 
-Any static assets, like images, can be placed in the `public/` directory.
+## Drafts
 
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Every entry starts with `status: draft`. Drafts show on your computer with a "Draft" label and are left out of the public site, its search, its sitemap and its alternatives pages. To publish an entry, change its last line to `status: published`.
