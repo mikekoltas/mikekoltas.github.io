@@ -1,4 +1,4 @@
-# Site Name
+# projectgh
 
 A small directory of open source tools for creators and one-person businesses, organised by the job you want done. Tools in each job are ranked by GitHub stars.
 
