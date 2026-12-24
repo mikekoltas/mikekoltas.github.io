@@ -9,11 +9,14 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "preview:drafts": "PREVIEW_DRAFTS=1 astro build && astro preview",
+    "preview:drafts": "PREVIEW_DRAFTS=1 astro build --outDir dist-preview && astro preview --outDir dist-preview",
     "refresh": "node --env-file-if-exists=.env --import tsx scripts/fetch-github.ts",
+    "new": "tsx scripts/new-repo.ts",
+    "review": "tsx scripts/review.ts",
     "test": "vitest run",
+    "test:browser": "playwright test",
     "typecheck": "astro check",
-    "check": "npm run typecheck && npm run test && npm run build"
+    "check": "npm run typecheck && npm run test && npm run build && tsx scripts/check-site.ts dist --public && npm run test:browser && tsx scripts/check-site.ts dist-preview"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
@@ -21,8 +24,10 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.66.1",
     "@tailwindcss/vite": "^4.3.5",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",

@@ -6,6 +6,7 @@ import Stars from '../../components/Stars.astro';
 import { getCatalog, type UseCase } from '../../lib/catalog';
 import { PLATFORM_LABEL, SETUP_LABEL } from '../../lib/format';
 import { PLATFORMS, SETUP_LEVELS } from '../../lib/schemas';
+import { breadcrumbData, listData } from '../../lib/seo';
 
 export async function getStaticPaths() {
   const { useCases } = await getCatalog();
@@ -26,6 +27,13 @@ const kind = tools.every((t) => t.isOpenSource) ? 'open source ' : '';
 <BaseLayout
   title={`${useCase.title}: ${kind}tools ranked by stars`}
   description={`${tools.length} ${kind}${toolWord} to ${useCase.title.toLowerCase()}, ranked by GitHub stars, with setup difficulty, real costs and the main catch for each.`}
+  jsonLd={[
+    listData(useCase.title, tools),
+    breadcrumbData([
+      { name: 'Home', url: '/' },
+      { name: useCase.title, url: useCase.url },
+    ]),
+  ]}
 >
   <p class="eyebrow"><a href="/#jobs" class="text-muted">Jobs</a></p>
   <h1 class="mt-2 text-[2.3rem] sm:text-5xl">{useCase.title}</h1>

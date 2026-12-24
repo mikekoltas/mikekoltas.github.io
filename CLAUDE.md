@@ -7,9 +7,11 @@ A static directory of open source tools for non-technical creators, organised by
 - `npm run dev`: local site, drafts visible
 - `npm run build`: production build, drafts excluded
 - `npm run preview:drafts`: production build with drafts, marked noindex
-- `npm run check`: typecheck, unit tests, build
-- `npm run test`: unit tests only
+- `npm run check`: typecheck, unit tests, production build, draft-leak and link check, browser and accessibility tests
+- `npm run test`: unit tests only. `npm run test:browser`: Playwright only
 - `npm run refresh`: fetch GitHub stats (optional `GITHUB_TOKEN` in `.env`)
+- `npm run new -- owner/name use-case`: starter file for a new entry
+- `npm run review`: entries awaiting the owner's review
 
 ## Structure
 
@@ -18,7 +20,13 @@ A static directory of open source tools for non-technical creators, organised by
 - `data/github/stats.json`, `star-history.json`: written only by `scripts/fetch-github.ts`. Never hand-edit.
 - `src/lib/catalog.ts`: the single place that joins content with stats and applies the draft rule. All pages get tools from `getCatalog()`.
 - `src/lib/ranking.ts`: sort and filter rules, shared by build, browser and tests.
-- Stack: Astro 7 (static), Tailwind 4, TypeScript strict, Vitest. Check official docs before changing setup.
+- `src/lib/seo.ts`: structured data. No rating or review markup.
+- `scripts/check-site.ts`: checks a built folder for broken internal links and leaked drafts.
+- `tests/unit` (Vitest, saved GitHub responses, never the network) and `tests/e2e` (Playwright and axe, run against a drafts build in `dist-preview` served by `scripts/serve.ts`).
+- `.github/workflows`: `ci.yml` (checks), `refresh.yml` (daily stars, then calls `deploy.yml`), `deploy.yml` (GitHub Pages).
+- Stack: Astro 7 (static), Tailwind 4, TypeScript strict, Vitest, Playwright. Check official docs before changing setup.
+- `astro dev` and `astro preview` put themselves in the background when run by an agent. Stop only a server you started.
+- Page text must say "open source" about a list only when every tool in it has `isOpenSource: true`.
 
 ## Accuracy rules
 

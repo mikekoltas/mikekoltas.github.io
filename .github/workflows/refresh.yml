@@ -1,0 +1,66 @@
+# Fetches fresh star counts from GitHub once a day, saves them, and publishes the site.
+#
+# Why the deploy is called from here: a commit pushed by a workflow with the built-in
+# token does not start other workflows. So this workflow does not rely on its push to
+# trigger the deploy. It calls the deploy workflow itself as its last job.
+name: Daily refresh
+
+on:
+  schedule:
+    - cron: '17 5 * * *' # every day at 05:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Fetch star counts
+        # The built-in token is only used to read public repo details at a higher rate limit.
+        # The script never prints it.
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -o pipefail
+          npm run --silent refresh | tee refresh-report.txt
+      - name: Add the report to the run summary
+        if: always()
+        run: |
+          {
+            echo '### Daily refresh'
+            echo '```'
+            cat refresh-report.txt 2>/dev/null || echo 'No report was produced.'
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Make sure the site still builds with the new numbers
+        run: npm run build
+      - name: Save the new numbers
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/github
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Refresh GitHub star counts"
+            git push
+          fi
+
+  deploy:
+    needs: refresh
+    uses: ./.github/workflows/deploy.yml

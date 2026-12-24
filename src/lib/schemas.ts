@@ -75,6 +75,8 @@ export function crossCheck(
     const key = data.repo.toLowerCase();
     if (seen.has(key)) problems.push(`repos/${file}: "${data.repo}" is already listed in repos/${seen.get(key)}`);
     seen.set(key, file);
+    if (data.status === 'published' && JSON.stringify(data).includes('TODO'))
+      problems.push(`repos/${file}: it is published but still has lines marked TODO`);
     for (const uc of data.useCases) {
       if (!useCaseSlugs.has(uc)) problems.push(`repos/${file}: use case "${uc}" does not exist in use-cases/`);
     }

@@ -7,12 +7,12 @@ const { paidTools } = await getCatalog();
 
 <BaseLayout
   title="Free, open source alternatives to paid tools"
-  description="Pick a paid tool you would like to stop paying for and see the open source tools that can do the same job, ranked by GitHub stars."
+  description="Pick a paid tool you would like to stop paying for and see the tools that can do the same job, ranked by GitHub stars."
 >
   <h1 class="text-[2.3rem] sm:text-5xl">Find a free alternative to...</h1>
   <p class="mt-5 text-lg">
-    Pick the paid tool you would like to stop paying for. Each page lists open source tools that can do the same job,
-    and says where they differ.
+    Pick the paid tool you would like to stop paying for. Each page lists tools that can do the same job, and says where
+    they differ. Any tool that is not open source is marked.
   </p>
   <p class="mt-3 text-muted">
     "Free" means no license fee. Many of these still need hosting or other services that cost money, and each tool's
@@ -30,7 +30,7 @@ const { paidTools } = await getCatalog();
               {paid.name}
             </a>
             <p class="mt-1 text-[0.95rem] text-muted">
-              {paid.alternatives.length} open source {paid.alternatives.length === 1 ? 'alternative' : 'alternatives'}:
+              {paid.alternatives.length} {paid.alternatives.length === 1 ? 'alternative' : 'alternatives'}:
               {' '}
               {paid.alternatives.map((a) => a.tool.name).join(', ')}
             </p>

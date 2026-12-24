@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ToolCard from '../../components/ToolCard.astro';
 import { getCatalog, type PaidTool } from '../../lib/catalog';
+import { breadcrumbData, listData } from '../../lib/seo';
 
 export async function getStaticPaths() {
   const { paidTools } = await getCatalog();
@@ -13,17 +14,30 @@ interface Props {
 }
 const { paid } = Astro.props;
 const n = paid.alternatives.length;
+// Say "open source" only when every alternative really is.
+const allOpen = paid.alternatives.every((a) => a.tool.isOpenSource);
+const heading = `${allOpen ? 'Open source alternatives' : 'Alternatives'} to ${paid.name}`;
+const kind = allOpen ? 'open source ' : '';
 ---
 
 <BaseLayout
-  title={`Open source alternatives to ${paid.name}`}
-  description={`${n} open source ${n === 1 ? 'tool' : 'tools'} that can replace ${paid.name}, ranked by GitHub stars, with setup difficulty, real costs and the main catch for each.`}
+  title={heading}
+  description={`${n} ${kind}${n === 1 ? 'tool' : 'tools'} that can replace ${paid.name}, ranked by GitHub stars, with setup difficulty, real costs and the main catch for each.`}
+  jsonLd={[
+    listData(heading, paid.alternatives.map((a) => a.tool)),
+    breadcrumbData([
+      { name: 'Home', url: '/' },
+      { name: 'Free alternatives', url: '/alternatives/' },
+      { name: paid.name, url: paid.url },
+    ]),
+  ]}
 >
   <p class="eyebrow"><a href="/alternatives/" class="text-muted">Free alternatives</a></p>
-  <h1 class="mt-2 text-[2.3rem] sm:text-5xl">Open source alternatives to {paid.name}</h1>
+  <h1 class="mt-2 text-[2.3rem] sm:text-5xl">{heading}</h1>
   <p class="mt-5 text-lg">
-    {n === 1 ? 'One open source tool' : `${n} open source tools`} that can do the job you use {paid.name} for, most
-    GitHub stars first. None is an exact copy, so each one notes the difference that matters most.
+    {n === 1 ? `One ${kind}tool` : `${n} ${kind}tools`} that can do the job you use {paid.name} for, most GitHub stars
+    first. None is an exact copy, so each one notes the difference that matters most.
+    {!allOpen && ' Tools that are not open source are marked.'}
   </p>
   <p class="mt-3 text-[0.92rem] text-muted">
     {paid.name} is a trademark of its owner. We have no connection with it.

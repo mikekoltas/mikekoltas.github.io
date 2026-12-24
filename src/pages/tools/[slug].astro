@@ -14,6 +14,7 @@ import {
   isPossiblyInactive,
   slugify,
 } from '../../lib/format';
+import { breadcrumbData, toolData } from '../../lib/seo';
 
 export async function getStaticPaths() {
   const { tools } = await getCatalog();
@@ -29,9 +30,18 @@ const myUseCases = useCases.filter((u) => tool.useCases.includes(u.slug));
 const related = myUseCases.map((u) => ({ useCase: u, tools: u.tools.filter((t) => t.slug !== tool.slug) }));
 const archived = tool.github?.archived ?? false;
 const inactive = !archived && isPossiblyInactive(tool.pushedAt);
+const trail = [
+  { name: 'Home', url: '/' },
+  ...myUseCases.slice(0, 1).map((u) => ({ name: u.title, url: u.url })),
+  { name: tool.name, url: tool.url },
+];
 ---
 
-<BaseLayout title={`${tool.name}: what it does, setup, cost and the catch`} description={tool.summary}>
+<BaseLayout
+  title={`${tool.name}: what it does, setup, cost and the catch`}
+  description={tool.summary}
+  jsonLd={[toolData(tool), breadcrumbData(trail)]}
+>
   <p class="eyebrow">
     {
       myUseCases.map((u, i) => (

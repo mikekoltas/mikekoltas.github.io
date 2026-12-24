@@ -3,11 +3,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import SearchForm from '../components/SearchForm.astro';
 import { site } from '../../site.config';
 import { getCatalog } from '../lib/catalog';
+import { websiteData } from '../lib/seo';
 
 const { useCases, paidTools } = await getCatalog();
 ---
 
-<BaseLayout title={site.name} description={site.description}>
+<BaseLayout title={site.name} description={site.description} jsonLd={[websiteData()]}>
   <h1 class="max-w-2xl text-[2.3rem] sm:text-5xl">{site.tagline}</h1>
   <p class="mt-4 max-w-xl text-lg text-muted">
     Free, open source tools for creators and one-person businesses, explained in plain English. Each one comes with

@@ -4,16 +4,20 @@ import { Font } from 'astro:assets';
 import { site } from '../../site.config';
 import { SHOWING_DRAFTS, statsUpdatedAt } from '../lib/catalog';
 import { formatDate } from '../lib/format';
+import { toJsonLd } from '../lib/seo';
 
 interface Props {
   title: string;
   description: string;
   /** Keep this page out of search engines (used for the 404 and search pages). */
   noindex?: boolean;
+  /** Structured data for search engines. See src/lib/seo.ts. */
+  jsonLd?: object[];
 }
-const { title, description, noindex = false } = Astro.props;
+const { title, description, noindex = false, jsonLd = [] } = Astro.props;
 const fullTitle = title === site.name ? `${site.name}: ${site.tagline}` : `${title} | ${site.name}`;
 const canonical = new URL(Astro.url.pathname, site.url).href;
+const shareImage = new URL('/og.png', site.url).href;
 ---
 
 <!doctype html>
@@ -30,7 +34,17 @@ const canonical = new URL(Astro.url.pathname, site.url).href;
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={shareImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={`${site.name}: ${site.tagline}`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={shareImage} />
+    <meta name="theme-color" content="#f7f2e8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#181613" media="(prefers-color-scheme: dark)" />
+    {jsonLd.map((data) => <script is:inline type="application/ld+json" set:html={toJsonLd(data)} />)}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <Font cssVariable="--font-newsreader" preload />
     <slot name="head" />
@@ -41,9 +55,9 @@ const canonical = new URL(Astro.url.pathname, site.url).href;
     </a>
     {
       SHOWING_DRAFTS && (
-        <p class="notice border-l-0 text-center text-[0.85rem]">
-          Preview: entries marked Draft are visible here. The public site leaves them out.
-        </p>
+        <aside aria-label="Preview notice" class="notice border-l-0 text-center text-[0.85rem]">
+          <p>Preview: entries marked Draft are visible here. The public site leaves them out.</p>
+        </aside>
       )
     }
     <header class="border-b border-rule">
