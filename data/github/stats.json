@@ -2,7 +2,7 @@
   "repos": {
     "activepieces/activepieces": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:24.443Z",
+      "fetchedAt": "2026-12-24T00:21:48.397Z",
       "forks": 4734,
       "fullName": "activepieces/activepieces",
       "homepage": "https://www.activepieces.com",
@@ -27,8 +27,8 @@
     },
     "audacity/audacity": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:24.608Z",
-      "forks": 2805,
+      "fetchedAt": "2026-12-24T00:21:48.706Z",
+      "forks": 2806,
       "fullName": "audacity/audacity",
       "homepage": "https://www.audacityteam.org/manual/getting-started/",
       "license": "NOASSERTION",
@@ -46,7 +46,7 @@
     },
     "chidiwilliams/buzz": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:24.780Z",
+      "fetchedAt": "2026-12-24T00:21:48.949Z",
       "forks": 1777,
       "fullName": "chidiwilliams/buzz",
       "homepage": "https://chidiwilliams.github.io/buzz",
@@ -59,13 +59,13 @@
     },
     "comfy-org/comfyui": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:24.973Z",
-      "forks": 18451,
+      "fetchedAt": "2026-12-24T00:21:49.200Z",
+      "forks": 18452,
       "fullName": "Comfy-Org/ComfyUI",
       "homepage": "https://www.comfy.org/",
       "license": "GPL-3.0",
-      "pushedAt": "2026-12-23T22:44:18Z",
-      "stars": 152711,
+      "pushedAt": "2026-12-24T00:10:36Z",
+      "stars": 152713,
       "topics": [
         "ai",
         "comfy",
@@ -77,8 +77,8 @@
     },
     "dgtlmoon/changedetection.io": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:25.131Z",
-      "forks": 2360,
+      "fetchedAt": "2026-12-24T00:21:49.506Z",
+      "forks": 2361,
       "fullName": "dgtlmoon/changedetection.io",
       "homepage": "https://changedetection.io",
       "license": "Apache-2.0",
@@ -109,8 +109,8 @@
     },
     "excalidraw/excalidraw": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:25.310Z",
-      "forks": 16740,
+      "fetchedAt": "2026-12-24T00:21:49.751Z",
+      "forks": 16741,
       "fullName": "excalidraw/excalidraw",
       "homepage": "https://excalidraw.com",
       "license": "MIT",
@@ -128,7 +128,7 @@
     },
     "gnome/gimp": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:25.483Z",
+      "fetchedAt": "2026-12-24T00:21:50.045Z",
       "forks": 943,
       "fullName": "GNOME/gimp",
       "homepage": "https://gitlab.gnome.org/GNOME/gimp",
@@ -139,13 +139,13 @@
     },
     "handbrake/handbrake": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:25.646Z",
+      "fetchedAt": "2026-12-24T00:21:50.355Z",
       "forks": 1803,
       "fullName": "HandBrake/HandBrake",
       "homepage": "https://handbrake.fr",
       "license": "NOASSERTION",
       "pushedAt": "2026-12-23T21:38:47Z",
-      "stars": 25523,
+      "stars": 25524,
       "topics": [
         "gplv2",
         "multi-platform",
@@ -154,7 +154,7 @@
     },
     "huginn/huginn": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:25.807Z",
+      "fetchedAt": "2026-12-24T00:21:50.652Z",
       "forks": 4403,
       "fullName": "huginn/huginn",
       "homepage": null,
@@ -176,7 +176,7 @@
     },
     "janhq/jan": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:26.006Z",
+      "fetchedAt": "2026-12-24T00:21:50.942Z",
       "forks": 3372,
       "fullName": "janhq/jan",
       "homepage": "https://jan.ai/",
@@ -196,7 +196,7 @@
     },
     "kde/kdenlive": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:26.169Z",
+      "fetchedAt": "2026-12-24T00:21:51.196Z",
       "forks": 632,
       "fullName": "KDE/kdenlive",
       "homepage": "https://invent.kde.org/multimedia/kdenlive",
@@ -207,7 +207,7 @@
     },
     "kde/krita": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:26.324Z",
+      "fetchedAt": "2026-12-24T00:21:51.459Z",
       "forks": 976,
       "fullName": "KDE/krita",
       "homepage": "https://invent.kde.org/graphics/krita",
@@ -218,7 +218,7 @@
     },
     "knadh/listmonk": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:26.531Z",
+      "fetchedAt": "2026-12-24T00:21:51.736Z",
       "forks": 2928,
       "fullName": "knadh/listmonk",
       "homepage": "https://listmonk.app",
@@ -243,7 +243,7 @@
     },
     "mailpoet/mailpoet": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:26.714Z",
+      "fetchedAt": "2026-12-24T00:21:52.042Z",
       "forks": 76,
       "fullName": "mailpoet/mailpoet",
       "homepage": "https://wordpress.org/plugins/mailpoet/",
@@ -260,13 +260,13 @@
     },
     "mifi/lossless-cut": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:26.881Z",
+      "fetchedAt": "2026-12-24T00:21:52.297Z",
       "forks": 2471,
       "fullName": "mifi/lossless-cut",
       "homepage": "https://losslesscut.app/",
       "license": "GPL-2.0",
       "pushedAt": "2026-12-16T11:17:47Z",
-      "stars": 47483,
+      "stars": 47485,
       "topics": [
         "codec",
         "cut",
@@ -282,12 +282,12 @@
     },
     "mintplex-labs/anything-llm": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:27.055Z",
+      "fetchedAt": "2026-12-24T00:21:52.566Z",
       "forks": 7917,
       "fullName": "Mintplex-Labs/anything-llm",
       "homepage": "https://anythingllm.com",
       "license": "MIT",
-      "pushedAt": "2026-12-23T23:26:39Z",
+      "pushedAt": "2026-12-24T00:01:47Z",
       "stars": 69551,
       "topics": [
         "agent-computer",
@@ -309,7 +309,7 @@
     },
     "mltframework/shotcut": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:27.231Z",
+      "fetchedAt": "2026-12-24T00:21:52.831Z",
       "forks": 1637,
       "fullName": "mltframework/shotcut",
       "homepage": "https://www.shotcut.org",
@@ -326,12 +326,12 @@
     },
     "mudler/localai": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:27.393Z",
+      "fetchedAt": "2026-12-24T00:21:53.087Z",
       "forks": 4736,
       "fullName": "mudler/LocalAI",
       "homepage": "https://localai.io",
       "license": "MIT",
-      "pushedAt": "2026-12-23T23:30:12Z",
+      "pushedAt": "2026-12-24T00:20:02Z",
       "stars": 51107,
       "topics": [
         "agents",
@@ -355,13 +355,13 @@
     },
     "n8n-io/n8n": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:27.412Z",
-      "forks": 61962,
+      "fetchedAt": "2026-12-24T00:21:53.335Z",
+      "forks": 61963,
       "fullName": "n8n-io/n8n",
       "homepage": "https://n8n.io",
       "license": "NOASSERTION",
-      "pushedAt": "2026-12-23T23:44:35Z",
-      "stars": 215102,
+      "pushedAt": "2026-12-24T00:08:25Z",
+      "stars": 215121,
       "topics": [
         "ai",
         "apis",
@@ -387,7 +387,7 @@
     },
     "node-red/node-red": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:27.581Z",
+      "fetchedAt": "2026-12-24T00:21:53.592Z",
       "forks": 4012,
       "fullName": "node-red/node-red",
       "homepage": "http://nodered.org",
@@ -405,12 +405,12 @@
     },
     "obsproject/obs-studio": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:27.600Z",
+      "fetchedAt": "2026-12-24T00:21:53.906Z",
       "forks": 11707,
       "fullName": "obsproject/obs-studio",
       "homepage": "https://obsproject.com",
       "license": "GPL-2.0",
-      "pushedAt": "2026-12-23T23:42:36Z",
+      "pushedAt": "2026-12-23T23:53:25Z",
       "stars": 81532,
       "topics": [
         "c",
@@ -428,13 +428,13 @@
     },
     "ollama/ollama": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:27.770Z",
+      "fetchedAt": "2026-12-24T00:21:54.186Z",
       "forks": 19857,
       "fullName": "ollama/ollama",
       "homepage": "https://ollama.com",
       "license": "MIT",
-      "pushedAt": "2026-12-23T23:35:21Z",
-      "stars": 191211,
+      "pushedAt": "2026-12-24T00:17:40Z",
+      "stars": 191212,
       "topics": [
         "deepseek",
         "gemma",
@@ -454,13 +454,13 @@
     },
     "open-webui/open-webui": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:27.941Z",
+      "fetchedAt": "2026-12-24T00:21:54.479Z",
       "forks": 23455,
       "fullName": "open-webui/open-webui",
       "homepage": "https://openwebui.com",
       "license": "NOASSERTION",
-      "pushedAt": "2026-12-23T18:41:57Z",
-      "stars": 161861,
+      "pushedAt": "2026-12-24T00:13:02Z",
+      "stars": 161863,
       "topics": [
         "ai",
         "llm",
@@ -481,12 +481,12 @@
     },
     "openshot/openshot-qt": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:28.146Z",
+      "fetchedAt": "2026-12-24T00:21:54.795Z",
       "forks": 886,
       "fullName": "OpenShot/openshot-qt",
       "homepage": "http://www.openshot.org",
       "license": "NOASSERTION",
-      "pushedAt": "2026-12-23T23:39:12Z",
+      "pushedAt": "2026-12-24T00:12:59Z",
       "stars": 6976,
       "topics": [
         "c-plus-plus",
@@ -502,12 +502,12 @@
     },
     "penpot/penpot": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:28.320Z",
+      "fetchedAt": "2026-12-24T00:21:55.086Z",
       "forks": 4594,
       "fullName": "penpot/penpot",
       "homepage": "https://penpot.app",
       "license": "MPL-2.0",
-      "pushedAt": "2026-12-23T22:41:51Z",
+      "pushedAt": "2026-12-24T00:11:32Z",
       "stars": 63711,
       "topics": [
         "clojure",
@@ -521,7 +521,7 @@
     },
     "pentacent/keila": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:28.494Z",
+      "fetchedAt": "2026-12-24T00:21:55.375Z",
       "forks": 190,
       "fullName": "pentacent/keila",
       "homepage": "https://keila.io",
@@ -532,7 +532,7 @@
     },
     "phplist/phplist3": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:28.648Z",
+      "fetchedAt": "2026-12-24T00:21:55.691Z",
       "forks": 288,
       "fullName": "phpList/phplist3",
       "homepage": "https://www.phplist.org",
@@ -562,7 +562,7 @@
     },
     "pintaproject/pinta": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:28.821Z",
+      "fetchedAt": "2026-12-24T00:21:55.951Z",
       "forks": 423,
       "fullName": "PintaProject/Pinta",
       "homepage": "http://www.pinta-project.com/",
@@ -582,7 +582,7 @@
     },
     "tryghost/ghost": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:28.994Z",
+      "fetchedAt": "2026-12-24T00:21:56.238Z",
       "forks": 12105,
       "fullName": "TryGhost/Ghost",
       "homepage": "https://ghost.org",
@@ -602,13 +602,13 @@
     },
     "upscayl/upscayl": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:29.152Z",
+      "fetchedAt": "2026-12-24T00:21:56.474Z",
       "forks": 2928,
       "fullName": "upscayl/upscayl",
       "homepage": "https://upscayl.org",
       "license": "AGPL-3.0",
       "pushedAt": "2026-12-23T14:47:45Z",
-      "stars": 54800,
+      "stars": 54801,
       "topics": [
         "ai",
         "electron",
@@ -625,7 +625,7 @@
     },
     "useplunk/plunk": {
       "archived": false,
-      "fetchedAt": "2026-12-23T23:46:29.336Z",
+      "fetchedAt": "2026-12-24T00:21:56.791Z",
       "forks": 449,
       "fullName": "useplunk/plunk",
       "homepage": "https://www.useplunk.com",
@@ -635,5 +635,5 @@
       "topics": []
     }
   },
-  "updatedAt": "2026-12-23T23:46:29.336Z"
+  "updatedAt": "2026-12-24T00:21:56.791Z"
 }
