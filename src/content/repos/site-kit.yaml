@@ -1,0 +1,49 @@
+repo: google/site-kit-wp
+slug: site-kit
+name: Site Kit by Google
+summary: Google's own WordPress plugin. See which searches bring people to your site, right inside your WordPress dashboard.
+description: |-
+  Site Kit is made by Google. It connects a WordPress site to Google's free services, including Search Console, Analytics and PageSpeed Insights, and shows their figures inside WordPress.
+
+  For a local business, the useful part is Search Console: it shows the words people typed into Google before they saw or clicked your site, so you can tell whether local searches are finding you.
+
+  It does not connect to a Google Business Profile.
+useCases:
+  - get-found-locally
+goodFor:
+  - Checking whether local searches lead to your website
+  - WordPress owners who have never set up Search Console
+  - Seeing search and visitor figures without leaving WordPress
+skipIf:
+  - Your site is not built with WordPress
+  - You want to manage your business profile or reviews
+  - You would rather not connect your site to Google's services
+catch: >-
+  It reports on your website only, not on your Google Business Profile. It also adds
+  Google's tracking to your site if you switch on Analytics.
+setupLevel: easy
+setupNotes: |-
+  Install it from inside WordPress: go to Plugins, choose Add New, search for "Site Kit by Google" and activate it. Then sign in with a Google account and follow the steps. According to the plugin's notes, figures can take a few days to appear.
+costNotes: |-
+  Free. The plugin's notes say it will remain free, and that the Google services it connects to have their own terms and any fees.
+platforms:
+  - wordpress
+replaces:
+  - name: MonsterInsights
+    difference: Site Kit is free and made by Google, with simpler reports.
+licenseSummary: >-
+  Apache license version 2. You may use, change and share it freely, including for business.
+isOpenSource: true
+commercialUse: yes
+starsNote: >-
+  WordPress plugins are usually found and installed through WordPress, not GitHub, so
+  this star count understates how widely the plugin is used.
+firstStep:
+  label: See Site Kit on WordPress.org
+  url: https://wordpress.org/plugins/google-site-kit/
+sources:
+  - https://github.com/google/site-kit-wp
+  - https://github.com/google/site-kit-wp/blob/develop/LICENSE
+  - https://wordpress.org/plugins/google-site-kit/
+lastChecked: 2026-12-24
+status: draft

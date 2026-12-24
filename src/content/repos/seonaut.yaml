@@ -1,0 +1,49 @@
+repo: StJudeWasHere/seonaut
+slug: seonaut
+name: SEOnaut
+summary: Scan your website for problems that hurt it in search, such as broken links and missing titles, sorted by how serious they are.
+description: |-
+  SEOnaut reads through your website page by page and lists the problems it finds: broken links, pages that redirect badly, missing titles and descriptions, and similar faults. It groups them by severity so you know what to fix first.
+
+  It has nothing specific to local search. It is listed here because a business profile sends people and search engines to your website, and a site full of faults undermines that.
+
+  The project runs a hosted version with a free plan.
+useCases:
+  - get-found-locally
+goodFor:
+  - A health check on a small business website
+  - Finding broken links before customers do
+  - A to-do list to hand to whoever looks after your site
+skipIf:
+  - You have no website
+  - You want anything to do with Google Maps or your business profile
+  - Your site is large, unless you pay
+catch: >-
+  It checks your website only. It tells you nothing about your Google Business Profile,
+  reviews or where you rank.
+setupLevel: easy
+setupNotes: |-
+  We rate it "Easy" because of the official hosted version: sign up in a browser, enter your website address and start a scan.
+
+  Running it yourself uses Docker, which is a Technical job.
+costNotes: |-
+  When we checked on 24 December 2026, the hosted free plan covered 1 project of up to 500 pages, with no card needed. A paid plan was shown at 9 US dollars a month for more.
+platforms:
+  - web
+  - self-hosted
+replaces:
+  - name: Screaming Frog
+    difference: SEOnaut runs in a browser and is simpler, with fewer checks and options.
+licenseSummary: >-
+  MIT license. You may use, change and share it freely, including for business.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Start a free scan on seonaut.org
+  url: https://seonaut.org/
+sources:
+  - https://github.com/StJudeWasHere/seonaut
+  - https://github.com/StJudeWasHere/seonaut/blob/main/LICENSE
+  - https://seonaut.org/
+lastChecked: 2026-12-24
+status: draft

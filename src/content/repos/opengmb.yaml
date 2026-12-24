@@ -1,0 +1,56 @@
+repo: synectus/OpenGMB
+slug: opengmb
+name: OpenGMB
+summary: Manage a Google Business Profile in one place. Reply to reviews, schedule posts, edit hours and ask customers for reviews.
+description: |-
+  OpenGMB is a manager for Google Business Profiles, the listings that appear in Google Search and Maps. It gives you an inbox for reviews with replies, scheduled posts, edits to details such as opening hours, performance figures, and links and QR codes for asking customers to leave a review.
+
+  According to its README, it talks to Google only through the official Business Profile connection, and replies, posts and edits wait for a person to approve them.
+
+  The company behind it sells a hosted version. The code on GitHub is a "community edition" you can run on your own server.
+useCases:
+  - get-found-locally
+goodFor:
+  - Keeping on top of Google reviews and replying to them
+  - Posting regular updates to a business profile
+  - People who manage profiles for several locations or clients
+skipIf:
+  - You want a long-established tool with a track record
+  - You want a free hosted version
+  - You only have one profile and are happy using Google's own screens
+catch: >-
+  It is very new. The project started in October 2026, has few users so far and has no
+  numbered releases. The easy route is the paid hosted version.
+setupLevel: easy
+setupNotes: |-
+  We rate it "Easy" because of the official hosted version: you sign up and connect your Google account in a browser.
+
+  Running it yourself is a Technical job. It uses Docker (a tool that packages software so it runs the same on any server), and according to the docs you must also apply to Google for access to its Business Profile connection, which can take days.
+costNotes: |-
+  When we checked on 24 December 2026, the hosted version was shown at 10 US dollars a month per account, with a 14-day free trial and no card needed. Some features, such as AI-drafted replies and rank checks, use credit that is included up to a limit.
+
+  If you run it yourself, there is no license fee. You pay for a server, and the optional rank checks and AI drafts need your own accounts with other paid services.
+platforms:
+  - web
+  - self-hosted
+replaces:
+  - name: BrightLocal
+    difference: OpenGMB covers managing the profile itself. It is far newer and has fewer reporting tools.
+licenseSummary: >-
+  MIT license. You may use, change and share it freely, including for business.
+  The OpenGMB name and logo are trademarks. The hosted version has extra features that are not in the open source code.
+isOpenSource: true
+commercialUse: yes
+starsNote: >-
+  This project is only a few months old, so its low star count says little either way.
+  The README says the public code is copied from a private main copy.
+firstStep:
+  label: See the hosted plan and free trial
+  url: https://opengmb.synectus.com/pricing
+sources:
+  - https://github.com/synectus/OpenGMB
+  - https://github.com/synectus/OpenGMB/blob/main/LICENSE
+  - https://opengmb.synectus.com/pricing
+  - https://opengmb.synectus.com/docs/self-hosting
+lastChecked: 2026-12-24
+status: draft

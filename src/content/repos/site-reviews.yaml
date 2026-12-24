@@ -1,0 +1,50 @@
+repo: pryley/site-reviews
+slug: site-reviews
+name: Site Reviews
+summary: Collect and show customer reviews on your own WordPress site, with the markup that lets star ratings appear in search results.
+description: |-
+  Site Reviews is a WordPress plugin. Customers leave a star rating and a review through a form on your site. You approve reviews, reply to them, and display them on any page.
+
+  It also adds "schema", which is hidden information that tells search engines a page contains reviews, so your star rating can be shown beside your result.
+
+  These are reviews on your own website. The plugin does not read, show or change your Google reviews.
+useCases:
+  - get-found-locally
+goodFor:
+  - Local businesses with a WordPress site and happy customers
+  - Showing reviews you control on your own pages
+  - Service pages that would benefit from visible ratings
+skipIf:
+  - Your site is not built with WordPress
+  - You want to display or manage your Google reviews
+  - You want reviews checked by an independent service
+catch: >-
+  It only handles reviews left on your own site. It does nothing to your Google star
+  rating, and search engines decide for themselves whether to show the stars.
+setupLevel: easy
+setupNotes: |-
+  Install it from inside WordPress: go to Plugins, choose Add New, search for "Site Reviews" and activate it. Then add the review form and the list of reviews to a page.
+costNotes: |-
+  The plugin is free. The maker sells optional paid add-ons, and we did not check their prices.
+platforms:
+  - wordpress
+replaces:
+  - name: Trustpilot
+    difference: Reviews stay on your own site and are free to collect, but nobody independent verifies them.
+licenseSummary: >-
+  GPL version 3. You may use it freely, including for business. If you share a changed
+  version, you must share your changes too.
+isOpenSource: true
+commercialUse: yes
+starsNote: >-
+  WordPress plugins are usually found and installed through WordPress, not GitHub, so
+  this star count understates how widely the plugin is used.
+firstStep:
+  label: See Site Reviews on WordPress.org
+  url: https://wordpress.org/plugins/site-reviews/
+sources:
+  - https://github.com/pryley/site-reviews
+  - https://github.com/pryley/site-reviews/blob/main/LICENSE
+  - https://wordpress.org/plugins/site-reviews/
+lastChecked: 2026-12-24
+status: draft

@@ -1,0 +1,50 @@
+repo: sybrew/the-seo-framework
+slug: the-seo-framework
+name: The SEO Framework
+summary: A lean WordPress plugin for search basics, with no adverts. Its local business add-on is paid.
+description: |-
+  The SEO Framework is a WordPress plugin that sets up page titles, descriptions and a sitemap (a list of your pages for search engines) largely by itself. It is known for staying out of the way: the plugin's own FAQ says there is no premium version of the core plugin.
+
+  Local business details for search engines come from an add-on called Local. That add-on is installed through a second plugin, and according to the project's site it needs a paid subscription.
+useCases:
+  - get-found-locally
+goodFor:
+  - WordPress owners who want the basics handled quietly
+  - People put off by adverts and upgrade prompts in other plugins
+  - Sites where speed matters
+skipIf:
+  - Your site is not built with WordPress
+  - You want writing suggestions as you edit
+  - You want local business features without paying
+catch: >-
+  Local business details are not in the free plugin. They need the paid Local add-on,
+  a second plugin and an account.
+setupLevel: easy
+setupNotes: |-
+  Install it from inside WordPress: go to Plugins, choose Add New, search for "The SEO Framework" and activate it. It works with its default settings.
+costNotes: |-
+  The core plugin is free. When we checked on 24 December 2026, the paid plans that unlock add-ons such as Local were shown from 7 US dollars a month, paid yearly.
+platforms:
+  - wordpress
+replaces:
+  - name: Rank Math Pro
+    difference: The SEO Framework is leaner and has no adverts, with fewer features built in.
+licenseSummary: >-
+  GPL version 3. You may use it freely, including for business. If you share a changed
+  version, you must share your changes too.
+isOpenSource: true
+commercialUse: yes
+starsNote: >-
+  WordPress plugins are usually found and installed through WordPress, not GitHub, so
+  this star count understates how widely the plugin is used.
+firstStep:
+  label: See The SEO Framework on WordPress.org
+  url: https://wordpress.org/plugins/autodescription/
+sources:
+  - https://github.com/sybrew/the-seo-framework
+  - https://github.com/sybrew/the-seo-framework/blob/master/license.txt
+  - https://wordpress.org/plugins/autodescription/
+  - https://theseoframework.com/extensions/local/
+  - https://theseoframework.com/pricing/
+lastChecked: 2026-12-24
+status: draft

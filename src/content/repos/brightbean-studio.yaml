@@ -1,0 +1,52 @@
+repo: brightbeanxyz/brightbean-studio
+slug: brightbean-studio
+name: BrightBean Studio
+summary: Plan and schedule social posts, including Google Business Profile updates, with a free hosted version.
+description: |-
+  BrightBean Studio is a social media manager with a calendar, post scheduling, approvals and figures on how posts performed.
+
+  It is listed here because it can publish to a Google Business Profile and show that profile's figures. According to its README, it does not handle reviews or comments on a business profile.
+
+  The project runs a free hosted version, and says that version uses the same code as the one on GitHub.
+useCases:
+  - get-found-locally
+goodFor:
+  - Trying scheduled business profile updates without paying
+  - Posting to a profile and to social accounts from one calendar
+  - People managing posts for several businesses
+skipIf:
+  - You want a tool with years of track record
+  - You want to manage Google reviews
+  - You prefer software with numbered, tested releases
+catch: >-
+  It is a young project, started in March 2026, with no numbered releases. We could not
+  confirm how much setup the hosted version needs before it will connect to a Google Business Profile.
+setupLevel: medium
+setupNotes: |-
+  The project offers a free hosted version you use in a browser, and one-click options for running your own copy.
+
+  We rate it "Medium" and not "Easy" because we could not confirm whether connecting a Google Business Profile on the hosted version needs any technical setup on Google's side. If you run it yourself, the README says you need your own Google developer credentials.
+costNotes: |-
+  When we checked on 24 December 2026, the hosted version was shown at 0 US dollars a month with no card needed. The project's website says it earns money from separate products.
+
+  If you run it yourself, there is no license fee. You pay for hosting.
+platforms:
+  - web
+  - self-hosted
+replaces:
+  - name: Buffer
+    difference: BrightBean Studio is free and open source, but much newer and less proven.
+licenseSummary: >-
+  AGPL version 3. You may use it freely, including for business. If you change the code
+  and let other people use your changed version over the internet, you must share your changes.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Try the free hosted version
+  url: https://brightbean.xyz/studio/
+sources:
+  - https://github.com/brightbeanxyz/brightbean-studio
+  - https://github.com/brightbeanxyz/brightbean-studio/blob/main/LICENSE
+  - https://brightbean.xyz/studio/
+lastChecked: 2026-12-24
+status: draft

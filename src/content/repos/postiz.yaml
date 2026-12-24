@@ -1,0 +1,55 @@
+repo: gitroomhq/postiz-app
+slug: postiz
+name: Postiz
+summary: Schedule posts to many social channels at once, including updates on your Google Business Profile.
+description: |-
+  Postiz is a social media scheduler. You write a post once, choose the channels, and set when it goes out.
+
+  It is listed here because one of its channels is Google Business Profile, so you can plan regular updates for your business listing alongside your other social posts. It does not handle Google reviews.
+
+  You can use the project's paid hosted version or run it on your own server.
+useCases:
+  - get-found-locally
+goodFor:
+  - Keeping a business profile active with regular updates
+  - Posting the same news to your profile and your social accounts in one go
+  - People who already schedule social media posts
+skipIf:
+  - You want to manage reviews, which it does not do
+  - You want a free hosted plan
+  - You only post to your business profile now and then, which Google lets you do for free
+catch: >-
+  The hosted version is paid after a 7-day trial. If you run it yourself, the docs say
+  you must apply to Google for access before posting to a business profile, which can take up to a week.
+setupLevel: easy
+setupNotes: |-
+  We rate it "Easy" because of Postiz Cloud, the official hosted version, which you use in a browser.
+
+  Running it yourself is a Technical job that uses Docker (a tool that packages software so it runs the same on any server) and two supporting database programs.
+costNotes: |-
+  When we checked on 24 December 2026, the hosted plans were shown from 29 US dollars a month, with a 7-day free trial. We did not confirm that the cheapest plan includes the Google Business Profile channel, so check before paying.
+
+  If you run it yourself, there is no license fee. You pay for a server.
+platforms:
+  - web
+  - self-hosted
+replaces:
+  - name: Buffer
+    difference: Postiz can be run on your own server. Its hosted version has no free plan.
+  - name: Hootsuite
+    difference: Postiz can be run on your own server, and is aimed at individuals and small teams.
+licenseSummary: >-
+  AGPL version 3. You may use it freely, including for business. If you change the code
+  and let other people use your changed version over the internet, you must share your changes.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Start a Postiz Cloud trial
+  url: https://postiz.com/
+sources:
+  - https://github.com/gitroomhq/postiz-app
+  - https://github.com/gitroomhq/postiz-app/blob/main/LICENSE
+  - https://postiz.com/pricing
+  - https://docs.postiz.com/providers/google-my-business
+lastChecked: 2026-12-24
+status: draft

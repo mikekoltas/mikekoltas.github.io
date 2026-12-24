@@ -1,0 +1,52 @@
+repo: alextselegidis/easyappointments
+slug: easyappointments
+name: Easy!Appointments
+summary: A booking page for your business. Customers pick a service and a time, and it lands in your calendar.
+description: |-
+  Easy!Appointments gives you an online booking page. Customers choose a service, a member of staff and a free time slot. You set your working hours and rules, and bookings can sync with Google Calendar.
+
+  It has no search or business profile features of its own. It is listed here because a booking link is one of the most useful things to add to a local business website and business profile.
+
+  You install it on your own web hosting, or pay the project for a managed version.
+useCases:
+  - get-found-locally
+goodFor:
+  - Appointment-based businesses such as salons, clinics and tutors
+  - Turning a profile visit into a booking
+  - People who want to avoid a fee for each member of staff
+skipIf:
+  - You do not take appointments
+  - You want a free hosted booking page
+  - You have no web hosting and do not want to pay for the managed version
+catch: >-
+  The free route means installing it on web hosting yourself, which includes creating
+  a database and editing a settings file. It does not improve search results directly.
+setupLevel: technical
+setupNotes: |-
+  According to the README, you upload the files to web hosting that has PHP and MySQL, create a database, and edit a settings file before running the installer.
+
+  The project also sells managed hosting, where it sets everything up for you.
+costNotes: |-
+  The software has no license fee. You need web hosting.
+
+  When we checked on 24 December 2026, the project's managed hosting was shown at 20 euros a month before tax, billed yearly.
+platforms:
+  - self-hosted
+replaces:
+  - name: Calendly
+    difference: You host it yourself and there is no fee per person, but setup is technical.
+licenseSummary: >-
+  GPL version 3. You may use it freely, including for business. If you share a changed
+  version, you must share your changes too.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Try the live demo
+  url: https://demo.easyappointments.org/
+sources:
+  - https://github.com/alextselegidis/easyappointments
+  - https://github.com/alextselegidis/easyappointments/blob/main/LICENSE
+  - https://easyappointments.org/
+  - https://easyappointments.org/premium
+lastChecked: 2026-12-24
+status: draft

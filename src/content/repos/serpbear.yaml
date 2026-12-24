@@ -1,0 +1,51 @@
+repo: towfiqi/serpbear
+slug: serpbear
+name: SerpBear
+summary: Track where your website ranks in Google for the searches you care about, down to city level, and get email updates.
+description: |-
+  SerpBear is a rank tracker. You give it your website and a list of searches, such as "plumber in Leeds", and it checks regularly where your site appears in Google's results and emails you the changes.
+
+  It can check from a chosen city, which matters for local searches. It tracks your website in the normal results only. It does not track your position in Google Maps or the map box.
+
+  It does not fetch results from Google by itself. You connect it to an outside service that does.
+useCases:
+  - get-found-locally
+goodFor:
+  - Watching a handful of local searches over time
+  - People who want a low running cost
+  - Seeing whether changes to your site move your position
+skipIf:
+  - You want to track your position in Google Maps
+  - You want one sign-up and nothing else to connect
+  - You want a free option that just works
+catch: >-
+  It needs a separate search data service to work, and you sign up for that yourself.
+  The README lists several of the free options it once relied on as no longer working.
+setupLevel: medium
+setupNotes: |-
+  The project's docs describe one-click hosting through a company called PikaPods, with no server to manage and no command line. You then create an account with a search data service and paste its key into SerpBear's settings.
+
+  Running it on your own server is a Technical job that uses Docker.
+costNotes: |-
+  The software has no license fee. According to the project's docs, hosting on PikaPods starts at about 1 US dollar a month.
+
+  The search data service is a separate cost. Prices depend on the service you choose and how many searches you track.
+platforms:
+  - self-hosted
+replaces:
+  - name: SE Ranking
+    difference: SerpBear only tracks website rankings, and you supply the search data service.
+licenseSummary: >-
+  MIT license. You may use, change and share it freely, including for business.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Read the one-click hosting guide
+  url: https://docs.serpbear.com/deployment/deploying-to-pikapods-1-click
+sources:
+  - https://github.com/towfiqi/serpbear
+  - https://github.com/towfiqi/serpbear/blob/main/LICENSE
+  - https://docs.serpbear.com/
+  - https://docs.serpbear.com/deployment/deploying-to-pikapods-1-click
+lastChecked: 2026-12-24
+status: draft

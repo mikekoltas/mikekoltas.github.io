@@ -2,13 +2,13 @@
   "repos": {
     "activepieces/activepieces": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:48.397Z",
+      "fetchedAt": "2026-12-24T00:54:37.091Z",
       "forks": 4734,
       "fullName": "activepieces/activepieces",
       "homepage": "https://www.activepieces.com",
       "license": "NOASSERTION",
       "pushedAt": "2026-12-23T22:31:32Z",
-      "stars": 26270,
+      "stars": 26271,
       "topics": [
         "ai-agent",
         "ai-agent-tools",
@@ -25,9 +25,33 @@
         "workflows"
       ]
     },
+    "alextselegidis/easyappointments": {
+      "archived": false,
+      "fetchedAt": "2026-12-24T00:54:37.258Z",
+      "forks": 1603,
+      "fullName": "alextselegidis/easyappointments",
+      "homepage": "https://easyappointments.org",
+      "license": "GPL-3.0",
+      "pushedAt": "2026-12-21T09:55:59Z",
+      "stars": 4564,
+      "topics": [
+        "appointments",
+        "codeigniter",
+        "events",
+        "google-calendar",
+        "javascript",
+        "mysql",
+        "php",
+        "rest-api",
+        "scheduler",
+        "sync",
+        "time",
+        "web"
+      ]
+    },
     "audacity/audacity": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:48.706Z",
+      "fetchedAt": "2026-12-24T00:54:37.425Z",
       "forks": 2806,
       "fullName": "audacity/audacity",
       "homepage": "https://www.audacityteam.org/manual/getting-started/",
@@ -44,28 +68,84 @@
         "wxwidgets-applications"
       ]
     },
+    "bennettblackcode/heatmapseo": {
+      "archived": false,
+      "fetchedAt": "2026-12-24T00:54:37.607Z",
+      "forks": 21,
+      "fullName": "BennettBlackCode/heatmapseo",
+      "homepage": "https://heatmapseo.com",
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-23T22:45:09Z",
+      "stars": 85,
+      "topics": [
+        "agpl",
+        "cloudflare-workers",
+        "dataforseo",
+        "geogrid",
+        "google-business-profile",
+        "google-map-pack",
+        "google-maps",
+        "local-falcon",
+        "local-rank-tracker",
+        "local-rank-tracking",
+        "local-seo",
+        "local-seo-tools",
+        "mcp",
+        "nextjs",
+        "rank-tracker",
+        "self-hosted",
+        "seo"
+      ]
+    },
+    "brightbeanxyz/brightbean-studio": {
+      "archived": false,
+      "fetchedAt": "2026-12-24T00:54:37.818Z",
+      "forks": 626,
+      "fullName": "brightbeanxyz/brightbean-studio",
+      "homepage": "https://brightbean.xyz/studio/",
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-17T22:40:01Z",
+      "stars": 2756,
+      "topics": [
+        "agpl",
+        "buffer-alternative",
+        "content-management",
+        "django",
+        "docker",
+        "htmx",
+        "multi-platform",
+        "open-source",
+        "python",
+        "scheduling",
+        "self-hosted",
+        "social-media",
+        "social-media-management",
+        "social-media-scheduler",
+        "tailwindcss"
+      ]
+    },
     "chidiwilliams/buzz": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:48.949Z",
+      "fetchedAt": "2026-12-24T00:54:37.835Z",
       "forks": 1777,
       "fullName": "chidiwilliams/buzz",
       "homepage": "https://chidiwilliams.github.io/buzz",
       "license": "MIT",
       "pushedAt": "2026-12-23T10:03:24Z",
-      "stars": 23626,
+      "stars": 23627,
       "topics": [
         "whisper"
       ]
     },
     "comfy-org/comfyui": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:49.200Z",
+      "fetchedAt": "2026-12-24T00:54:37.992Z",
       "forks": 18452,
       "fullName": "Comfy-Org/ComfyUI",
       "homepage": "https://www.comfy.org/",
       "license": "GPL-3.0",
       "pushedAt": "2026-12-24T00:10:36Z",
-      "stars": 152713,
+      "stars": 152715,
       "topics": [
         "ai",
         "comfy",
@@ -75,15 +155,38 @@
         "stable-diffusion"
       ]
     },
+    "corgicorner/bisibility": {
+      "archived": false,
+      "fetchedAt": "2026-12-24T00:54:38.179Z",
+      "forks": 40,
+      "fullName": "CorgiCorner/bisibility",
+      "homepage": "https://bisibility.com",
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-23T19:47:56Z",
+      "stars": 608,
+      "topics": [
+        "ai-tracking",
+        "google-serp",
+        "keyword-tracker",
+        "open-source-seo",
+        "rank-tracker",
+        "rank-tracking",
+        "self-hosted",
+        "seo",
+        "seo-monitoring",
+        "seo-tools",
+        "serp-tracking"
+      ]
+    },
     "dgtlmoon/changedetection.io": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:49.506Z",
+      "fetchedAt": "2026-12-24T00:54:38.335Z",
       "forks": 2361,
       "fullName": "dgtlmoon/changedetection.io",
       "homepage": "https://changedetection.io",
       "license": "Apache-2.0",
       "pushedAt": "2026-12-23T17:01:14Z",
-      "stars": 36610,
+      "stars": 36612,
       "topics": [
         "back-in-stock",
         "change-alert",
@@ -107,15 +210,38 @@
         "website-watcher"
       ]
     },
+    "every-app/open-seo": {
+      "archived": false,
+      "fetchedAt": "2026-12-24T00:54:38.496Z",
+      "forks": 4606,
+      "fullName": "every-app/open-seo",
+      "homepage": "https://openseo.so",
+      "license": "MIT",
+      "pushedAt": "2026-12-21T20:12:40Z",
+      "stars": 31292,
+      "topics": [
+        "backlink-analysis",
+        "google-search-console-mcp",
+        "keyword-research",
+        "mcp",
+        "seo",
+        "seo-agent",
+        "seo-audit",
+        "seo-automation",
+        "seo-skills",
+        "seo-tools",
+        "site-audit"
+      ]
+    },
     "excalidraw/excalidraw": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:49.751Z",
+      "fetchedAt": "2026-12-24T00:54:38.660Z",
       "forks": 16741,
       "fullName": "excalidraw/excalidraw",
       "homepage": "https://excalidraw.com",
       "license": "MIT",
       "pushedAt": "2026-12-23T19:52:03Z",
-      "stars": 137949,
+      "stars": 137951,
       "topics": [
         "canvas",
         "collaboration",
@@ -126,9 +252,35 @@
         "whiteboard"
       ]
     },
+    "gitroomhq/postiz-app": {
+      "archived": false,
+      "fetchedAt": "2026-12-24T00:54:38.840Z",
+      "forks": 8637,
+      "fullName": "gitroomhq/postiz-app",
+      "homepage": "https://postiz.com",
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-23T11:47:48Z",
+      "stars": 44417,
+      "topics": [
+        "agents",
+        "ai-agents",
+        "cli",
+        "mcp",
+        "nextjs",
+        "open-source",
+        "open-source-social-media-scheduling-tool",
+        "oss",
+        "postiz-cloud",
+        "postiz-hosted",
+        "redis",
+        "scheduling-tool",
+        "social-media-scheduling-tool",
+        "typescript"
+      ]
+    },
     "gnome/gimp": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:50.045Z",
+      "fetchedAt": "2026-12-24T00:54:39.026Z",
       "forks": 943,
       "fullName": "GNOME/gimp",
       "homepage": "https://gitlab.gnome.org/GNOME/gimp",
@@ -137,9 +289,23 @@
       "stars": 6683,
       "topics": []
     },
+    "google/site-kit-wp": {
+      "archived": false,
+      "fetchedAt": "2026-12-24T00:54:39.185Z",
+      "forks": 410,
+      "fullName": "google/site-kit-wp",
+      "homepage": "https://sitekit.withgoogle.com",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-23T15:58:11Z",
+      "stars": 1415,
+      "topics": [
+        "site-kit",
+        "wordpress"
+      ]
+    },
     "handbrake/handbrake": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:50.355Z",
+      "fetchedAt": "2026-12-24T00:54:39.343Z",
       "forks": 1803,
       "fullName": "HandBrake/HandBrake",
       "homepage": "https://handbrake.fr",
@@ -154,7 +320,7 @@
     },
     "huginn/huginn": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:50.652Z",
+      "fetchedAt": "2026-12-24T00:54:39.498Z",
       "forks": 4403,
       "fullName": "huginn/huginn",
       "homepage": null,
@@ -176,7 +342,7 @@
     },
     "janhq/jan": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:50.942Z",
+      "fetchedAt": "2026-12-24T00:54:39.703Z",
       "forks": 3372,
       "fullName": "janhq/jan",
       "homepage": "https://jan.ai/",
@@ -196,7 +362,7 @@
     },
     "kde/kdenlive": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:51.196Z",
+      "fetchedAt": "2026-12-24T00:54:39.886Z",
       "forks": 632,
       "fullName": "KDE/kdenlive",
       "homepage": "https://invent.kde.org/multimedia/kdenlive",
@@ -207,7 +373,7 @@
     },
     "kde/krita": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:51.459Z",
+      "fetchedAt": "2026-12-24T00:54:40.051Z",
       "forks": 976,
       "fullName": "KDE/krita",
       "homepage": "https://invent.kde.org/graphics/krita",
@@ -218,7 +384,7 @@
     },
     "knadh/listmonk": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:51.736Z",
+      "fetchedAt": "2026-12-24T00:54:40.227Z",
       "forks": 2928,
       "fullName": "knadh/listmonk",
       "homepage": "https://listmonk.app",
@@ -243,7 +409,7 @@
     },
     "mailpoet/mailpoet": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:52.042Z",
+      "fetchedAt": "2026-12-24T00:54:40.406Z",
       "forks": 76,
       "fullName": "mailpoet/mailpoet",
       "homepage": "https://wordpress.org/plugins/mailpoet/",
@@ -260,7 +426,7 @@
     },
     "mifi/lossless-cut": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:52.297Z",
+      "fetchedAt": "2026-12-24T00:54:40.567Z",
       "forks": 2471,
       "fullName": "mifi/lossless-cut",
       "homepage": "https://losslesscut.app/",
@@ -282,13 +448,13 @@
     },
     "mintplex-labs/anything-llm": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:52.566Z",
+      "fetchedAt": "2026-12-24T00:54:40.750Z",
       "forks": 7917,
       "fullName": "Mintplex-Labs/anything-llm",
       "homepage": "https://anythingllm.com",
       "license": "MIT",
       "pushedAt": "2026-12-24T00:01:47Z",
-      "stars": 69551,
+      "stars": 69552,
       "topics": [
         "agent-computer",
         "agent-harness",
@@ -309,7 +475,7 @@
     },
     "mltframework/shotcut": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:52.831Z",
+      "fetchedAt": "2026-12-24T00:54:40.954Z",
       "forks": 1637,
       "fullName": "mltframework/shotcut",
       "homepage": "https://www.shotcut.org",
@@ -326,7 +492,7 @@
     },
     "mudler/localai": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:53.087Z",
+      "fetchedAt": "2026-12-24T00:54:41.122Z",
       "forks": 4736,
       "fullName": "mudler/LocalAI",
       "homepage": "https://localai.io",
@@ -355,13 +521,13 @@
     },
     "n8n-io/n8n": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:53.335Z",
-      "forks": 61963,
+      "fetchedAt": "2026-12-24T00:54:41.282Z",
+      "forks": 61967,
       "fullName": "n8n-io/n8n",
       "homepage": "https://n8n.io",
       "license": "NOASSERTION",
-      "pushedAt": "2026-12-24T00:08:25Z",
-      "stars": 215121,
+      "pushedAt": "2026-12-24T00:53:59Z",
+      "stars": 215130,
       "topics": [
         "ai",
         "apis",
@@ -387,7 +553,7 @@
     },
     "node-red/node-red": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:53.592Z",
+      "fetchedAt": "2026-12-24T00:54:41.448Z",
       "forks": 4012,
       "fullName": "node-red/node-red",
       "homepage": "http://nodered.org",
@@ -405,13 +571,13 @@
     },
     "obsproject/obs-studio": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:53.906Z",
+      "fetchedAt": "2026-12-24T00:54:41.603Z",
       "forks": 11707,
       "fullName": "obsproject/obs-studio",
       "homepage": "https://obsproject.com",
       "license": "GPL-2.0",
-      "pushedAt": "2026-12-23T23:53:25Z",
-      "stars": 81532,
+      "pushedAt": "2026-12-24T00:40:53Z",
+      "stars": 81534,
       "topics": [
         "c",
         "c-plus-plus",
@@ -428,13 +594,13 @@
     },
     "ollama/ollama": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:54.186Z",
+      "fetchedAt": "2026-12-24T00:54:41.620Z",
       "forks": 19857,
       "fullName": "ollama/ollama",
       "homepage": "https://ollama.com",
       "license": "MIT",
-      "pushedAt": "2026-12-24T00:17:40Z",
-      "stars": 191212,
+      "pushedAt": "2026-12-24T00:45:33Z",
+      "stars": 191213,
       "topics": [
         "deepseek",
         "gemma",
@@ -454,13 +620,13 @@
     },
     "open-webui/open-webui": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:54.479Z",
+      "fetchedAt": "2026-12-24T00:54:41.637Z",
       "forks": 23455,
       "fullName": "open-webui/open-webui",
       "homepage": "https://openwebui.com",
       "license": "NOASSERTION",
       "pushedAt": "2026-12-24T00:13:02Z",
-      "stars": 161863,
+      "stars": 161867,
       "topics": [
         "ai",
         "llm",
@@ -481,7 +647,7 @@
     },
     "openshot/openshot-qt": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:54.795Z",
+      "fetchedAt": "2026-12-24T00:54:41.807Z",
       "forks": 886,
       "fullName": "OpenShot/openshot-qt",
       "homepage": "http://www.openshot.org",
@@ -502,13 +668,13 @@
     },
     "penpot/penpot": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:55.086Z",
+      "fetchedAt": "2026-12-24T00:54:41.978Z",
       "forks": 4594,
       "fullName": "penpot/penpot",
       "homepage": "https://penpot.app",
       "license": "MPL-2.0",
       "pushedAt": "2026-12-24T00:11:32Z",
-      "stars": 63711,
+      "stars": 63712,
       "topics": [
         "clojure",
         "clojurescript",
@@ -521,7 +687,7 @@
     },
     "pentacent/keila": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:55.375Z",
+      "fetchedAt": "2026-12-24T00:54:42.146Z",
       "forks": 190,
       "fullName": "pentacent/keila",
       "homepage": "https://keila.io",
@@ -532,7 +698,7 @@
     },
     "phplist/phplist3": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:55.691Z",
+      "fetchedAt": "2026-12-24T00:54:42.326Z",
       "forks": 288,
       "fullName": "phpList/phplist3",
       "homepage": "https://www.phplist.org",
@@ -562,7 +728,7 @@
     },
     "pintaproject/pinta": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:55.951Z",
+      "fetchedAt": "2026-12-24T00:54:42.504Z",
       "forks": 423,
       "fullName": "PintaProject/Pinta",
       "homepage": "http://www.pinta-project.com/",
@@ -580,14 +746,122 @@
         "pinta"
       ]
     },
+    "pryley/site-reviews": {
+      "archived": false,
+      "fetchedAt": "2026-12-24T00:54:42.672Z",
+      "forks": 22,
+      "fullName": "pryley/site-reviews",
+      "homepage": "https://site-reviews.com",
+      "license": "GPL-3.0",
+      "pushedAt": "2026-12-23T03:47:25Z",
+      "stars": 66,
+      "topics": [
+        "display-reviews",
+        "ratings",
+        "reviews",
+        "shortcodes",
+        "site-reviews",
+        "widgets",
+        "wordpress",
+        "wordpress-plugin"
+      ]
+    },
+    "stjudewashere/seonaut": {
+      "archived": false,
+      "fetchedAt": "2026-12-24T00:54:42.865Z",
+      "forks": 164,
+      "fullName": "StJudeWasHere/seonaut",
+      "homepage": "https://seonaut.org",
+      "license": "MIT",
+      "pushedAt": "2026-10-08T08:57:11Z",
+      "stars": 897,
+      "topics": [
+        "crawler",
+        "crawling",
+        "docker",
+        "docker-compose",
+        "go",
+        "golang",
+        "marketing-automation",
+        "seo",
+        "technical-seo",
+        "web"
+      ]
+    },
+    "sybrew/the-seo-framework": {
+      "archived": false,
+      "fetchedAt": "2026-12-24T00:54:43.027Z",
+      "forks": 66,
+      "fullName": "sybrew/the-seo-framework",
+      "homepage": "https://theseoframework.com/",
+      "license": "GPL-3.0",
+      "pushedAt": "2026-12-20T07:55:30Z",
+      "stars": 489,
+      "topics": [
+        "api",
+        "framework",
+        "metadata",
+        "opengraph",
+        "php",
+        "schema-org",
+        "seo",
+        "twitter",
+        "wordpress",
+        "wordpress-plugin",
+        "xml-sitemap"
+      ]
+    },
+    "synectus/opengmb": {
+      "archived": false,
+      "fetchedAt": "2026-12-24T00:54:43.213Z",
+      "forks": 21,
+      "fullName": "synectus/OpenGMB",
+      "homepage": "https://opengmb.synectus.com/open-source",
+      "license": "MIT",
+      "pushedAt": "2026-12-22T05:43:56Z",
+      "stars": 48,
+      "topics": [
+        "agency-tools",
+        "ai-agents",
+        "claude",
+        "docker",
+        "gmb",
+        "google-business-profile",
+        "google-my-business",
+        "local-seo",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "nextjs",
+        "open-source",
+        "postgresql",
+        "rank-tracking",
+        "reputation-management",
+        "review-management",
+        "self-hosted",
+        "seo",
+        "typescript"
+      ]
+    },
+    "towfiqi/serpbear": {
+      "archived": false,
+      "fetchedAt": "2026-12-24T00:54:43.481Z",
+      "forks": 334,
+      "fullName": "towfiqi/serpbear",
+      "homepage": "https://docs.serpbear.com/",
+      "license": "MIT",
+      "pushedAt": "2026-10-30T15:57:54Z",
+      "stars": 2231,
+      "topics": []
+    },
     "tryghost/ghost": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:56.238Z",
-      "forks": 12105,
+      "fetchedAt": "2026-12-24T00:54:43.656Z",
+      "forks": 12106,
       "fullName": "TryGhost/Ghost",
       "homepage": "https://ghost.org",
       "license": "MIT",
-      "pushedAt": "2026-12-23T23:42:25Z",
+      "pushedAt": "2026-12-24T00:39:23Z",
       "stars": 56086,
       "topics": [
         "blogging",
@@ -602,12 +876,12 @@
     },
     "upscayl/upscayl": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:56.474Z",
+      "fetchedAt": "2026-12-24T00:54:43.909Z",
       "forks": 2928,
       "fullName": "upscayl/upscayl",
       "homepage": "https://upscayl.org",
       "license": "AGPL-3.0",
-      "pushedAt": "2026-12-23T14:47:45Z",
+      "pushedAt": "2026-12-24T00:42:12Z",
       "stars": 54801,
       "topics": [
         "ai",
@@ -625,7 +899,7 @@
     },
     "useplunk/plunk": {
       "archived": false,
-      "fetchedAt": "2026-12-24T00:21:56.791Z",
+      "fetchedAt": "2026-12-24T00:54:44.082Z",
       "forks": 449,
       "fullName": "useplunk/plunk",
       "homepage": "https://www.useplunk.com",
@@ -633,7 +907,29 @@
       "pushedAt": "2026-12-23T15:28:37Z",
       "stars": 5686,
       "topics": []
+    },
+    "yoast/wordpress-seo": {
+      "archived": false,
+      "fetchedAt": "2026-12-24T00:54:44.257Z",
+      "forks": 1005,
+      "fullName": "Yoast/wordpress-seo",
+      "homepage": "https://yoast.com/wordpress/plugins/seo/",
+      "license": "NOASSERTION",
+      "pushedAt": "2026-12-23T12:03:03Z",
+      "stars": 2037,
+      "topics": [
+        "breadcrumbs",
+        "metadata",
+        "opengraph",
+        "php",
+        "plugin",
+        "seo",
+        "wordpress",
+        "xml-sitemap",
+        "yoast",
+        "yoast-seo"
+      ]
     }
   },
-  "updatedAt": "2026-12-24T00:21:56.791Z"
+  "updatedAt": "2026-12-24T00:54:44.257Z"
 }

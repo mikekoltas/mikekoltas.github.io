@@ -1,0 +1,54 @@
+repo: CorgiCorner/bisibility
+slug: bisibility
+name: bisibility
+summary: Track your Google rankings by city and tell the tool where your branches are, so it can spot your local results.
+description: |-
+  bisibility is a dashboard for tracking where a website ranks in Google, with keyword research and other search tools alongside.
+
+  For local work, it can check positions from a chosen city. You can also enter your physical branches as "business locations", which according to its docs lets it recognise which local Google results belong to you.
+
+  It measures only. It does not manage a Google Business Profile or its reviews.
+useCases:
+  - get-found-locally
+goodFor:
+  - Businesses with more than one branch
+  - Tracking local searches city by city
+  - People who want a low-priced hosted plan
+skipIf:
+  - You want to manage your profile, posts or reviews
+  - You want ongoing tracking for free
+  - You want a long-established tool
+catch: >-
+  The free plan gives one rank check. After that you need a paid plan, and the search
+  data it uses is charged separately. The project began in June 2026.
+setupLevel: medium
+setupNotes: |-
+  There is an official hosted version you use in a browser. We rate it "Medium" because setup includes proving you own your website and choosing how the search data is supplied.
+
+  Running it yourself is a Technical job.
+costNotes: |-
+  When we checked on 24 December 2026, paid hosted plans were shown from 9.99 US dollars a month. The pricing page says usage of the search data provider is separate.
+
+  If you run it yourself, there is no license fee, and you pay a search data company directly.
+platforms:
+  - web
+  - self-hosted
+replaces:
+  - name: Semrush
+    difference: bisibility is much cheaper to start and focuses on rank tracking, with a smaller toolset.
+licenseSummary: >-
+  AGPL version 3. You may use it freely, including for business. If you change the code
+  and let other people use your changed version over the internet, you must share your changes.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Look around the live demo
+  url: https://demo.bisibility.com
+sources:
+  - https://github.com/CorgiCorner/bisibility
+  - https://github.com/CorgiCorner/bisibility/blob/main/LICENSE
+  - https://github.com/CorgiCorner/bisibility/blob/main/docs/guides/business-locations.mdx
+  - https://bisibility.com/pricing
+  - https://bisibility.com/docs/hosted-quickstart
+lastChecked: 2026-12-24
+status: draft

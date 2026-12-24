@@ -1,0 +1,55 @@
+repo: every-app/open-seo
+slug: open-seo
+name: OpenSEO
+summary: An all-round search toolkit with local tools - check a Google Business Profile, read its reviews and map where it ranks nearby.
+description: |-
+  OpenSEO is a broad toolkit for search engine work: keyword research, rank tracking, website audits and more. You use it in a browser, and you pay for the search data each task uses.
+
+  For local businesses, its docs describe three useful tools. One checks a Google Business Profile for gaps, such as categories, hours and photos. One collects the profile's reviews. One checks where a business appears in Google Maps from a grid of points around it, so you can see how far your visibility reaches.
+
+  It reads and measures. It does not post to your profile or reply to reviews.
+useCases:
+  - get-found-locally
+goodFor:
+  - Seeing where you rank in Google Maps across your area
+  - Checking your own profile, or a competitor's, for gaps
+  - People who want one tool for local and general search work
+skipIf:
+  - You want a fixed monthly bill with no surprises
+  - You want to reply to reviews or publish posts
+  - You want something completely free
+catch: >-
+  You pay for each lookup. A map check costs one search for every point on the grid,
+  so costs add up with use. According to the docs, the app shows the cost before it runs.
+setupLevel: easy
+setupNotes: |-
+  We rate it "Easy" because of the official hosted version, which you use in a browser.
+
+  Running it yourself is a Technical job. According to the docs it uses Docker (a tool that packages software so it runs the same on any server), and needs an account with a search data company called DataForSEO, which has a minimum top-up of 50 US dollars.
+costNotes: |-
+  The hosted version is a paid subscription that includes an amount of usage, with a small free trial. We could not read the current figures from the pricing page, so check it before signing up.
+
+  If you run it yourself, there is no license fee, but you buy the search data yourself.
+platforms:
+  - web
+  - self-hosted
+replaces:
+  - name: Semrush
+    difference: OpenSEO charges for what you use, and its data comes from an outside provider.
+  - name: Local Falcon
+    difference: OpenSEO includes a map rank grid among many other tools, with fewer local reports.
+licenseSummary: >-
+  MIT license. You may use, change and share it freely, including for business.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Open OpenSEO in your browser
+  url: https://openseo.so
+sources:
+  - https://github.com/every-app/open-seo
+  - https://github.com/every-app/open-seo/blob/main/LICENSE
+  - https://github.com/every-app/open-seo/blob/main/web/content/docs/mcp-tools.md
+  - https://github.com/every-app/open-seo/blob/main/docs/DATAFORSEO_API_KEY.md
+  - https://openseo.so/pricing
+lastChecked: 2026-12-24
+status: draft

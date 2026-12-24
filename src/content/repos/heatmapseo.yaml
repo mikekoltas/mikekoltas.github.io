@@ -1,0 +1,52 @@
+repo: BennettBlackCode/heatmapseo
+slug: heatmapseo
+name: HeatmapSEO
+summary: See a colour-coded map of where your business ranks in Google Maps across your town, point by point.
+description: |-
+  HeatmapSEO runs the same Google Maps search from many points on a grid laid over your area, then colours each point by where your business ranked there. The result shows at a glance where nearby customers can find you and where they cannot.
+
+  According to its README, it can also compare you with competitors and repeat scans on a schedule.
+
+  The project runs a hosted version, and the code can be run on your own account with a hosting company.
+useCases:
+  - get-found-locally
+goodFor:
+  - Seeing how far from your door you show up in Google Maps
+  - Before and after checks when you improve your profile
+  - Showing a client or partner a clear picture
+skipIf:
+  - You want a tool with a track record
+  - You want more than a few free scans
+  - You want to manage your profile or reviews
+catch: >-
+  It is brand new: the project was published in December 2026. The free allowance is
+  three scans, and the README and the website give different prices for the paid plan.
+setupLevel: easy
+setupNotes: |-
+  We rate it "Easy" because of the official hosted version, which you use in a browser.
+
+  Running it yourself is a Technical job, and needs paid accounts with a hosting company and a search data company.
+costNotes: |-
+  When we checked on 24 December 2026, the website offered three free scans with no card needed. The project's README and its website showed different prices for the paid plan, so we have left the figure out. Check the website.
+platforms:
+  - web
+  - self-hosted
+replaces:
+  - name: Local Falcon
+    difference: HeatmapSEO is open source and can use your own search data account, but is brand new.
+licenseSummary: >-
+  AGPL version 3. You may use it freely, including for business. If you change the code
+  and let other people use your changed version over the internet, you must share your changes.
+isOpenSource: true
+commercialUse: yes
+starsNote: >-
+  This project is only weeks old, so its low star count says little either way.
+firstStep:
+  label: Try three free scans
+  url: https://heatmapseo.com/
+sources:
+  - https://github.com/BennettBlackCode/heatmapseo
+  - https://github.com/BennettBlackCode/heatmapseo/blob/main/LICENSE
+  - https://heatmapseo.com/
+lastChecked: 2026-12-24
+status: draft

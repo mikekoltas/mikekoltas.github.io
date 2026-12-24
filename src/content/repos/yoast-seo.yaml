@@ -1,0 +1,49 @@
+repo: Yoast/wordpress-seo
+slug: yoast-seo
+name: Yoast SEO
+summary: A WordPress plugin that handles search basics such as page titles, descriptions and sitemaps. Its local features are paid.
+description: |-
+  Yoast SEO is one of the most widely used WordPress plugins for search engines. The free plugin lets you set the title and description shown in search results, creates a sitemap (a list of your pages for search engines), and gives writing suggestions as you edit.
+
+  The features aimed at local businesses, such as local business details for search engines, opening hours and a store locator, are in a separate plugin called Yoast Local SEO. According to Yoast's site, that comes with its paid plans.
+useCases:
+  - get-found-locally
+goodFor:
+  - Getting the search basics right on a WordPress site
+  - People who want guidance while writing pages
+  - Businesses that may pay later for the local features
+skipIf:
+  - Your site is not built with WordPress
+  - You want local business features without paying
+  - You dislike plugins that promote their paid version
+catch: >-
+  The free plugin does not include the local features. Local business details, opening
+  hours and the store locator need a paid plan.
+setupLevel: easy
+setupNotes: |-
+  Install it from inside WordPress: go to Plugins, choose Add New, search for "Yoast SEO" and activate it. A setup guide then walks you through the first settings.
+costNotes: |-
+  The plugin is free. When we checked on 24 December 2026, Yoast SEO Premium, which includes the local features, was shown at 118.80 US dollars a year before tax.
+platforms:
+  - wordpress
+replaces:
+  - name: Rank Math Pro
+    difference: The free Yoast plugin covers the general basics. Neither gives you local features for free.
+licenseSummary: >-
+  GPL version 3. You may use it freely, including for business. If you share a changed
+  version, you must share your changes too. The paid add-ons are separate products.
+isOpenSource: true
+commercialUse: yes
+starsNote: >-
+  WordPress plugins are usually found and installed through WordPress, not GitHub, so
+  this star count understates how widely the plugin is used.
+firstStep:
+  label: See Yoast SEO on WordPress.org
+  url: https://wordpress.org/plugins/wordpress-seo/
+sources:
+  - https://github.com/Yoast/wordpress-seo
+  - https://github.com/Yoast/wordpress-seo/blob/trunk/license.txt
+  - https://wordpress.org/plugins/wordpress-seo/
+  - https://yoast.com/wordpress/plugins/local-seo/
+lastChecked: 2026-12-24
+status: draft
