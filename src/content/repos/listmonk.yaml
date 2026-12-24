@@ -1,0 +1,52 @@
+repo: knadh/listmonk
+slug: listmonk
+name: listmonk
+summary: Send newsletters to a large list from your own server, with no fee per subscriber. You supply the server and a sending service.
+description: |-
+  listmonk is a newsletter and mailing list manager that you run yourself. You keep your subscriber lists in it, write campaigns in a drag-and-drop builder or in plain text, send them, and see who opened and clicked.
+
+  It is built for big lists. According to the project's docs, it runs as a single program next to a database, which keeps the running costs low once it is set up.
+
+  It does not send the emails itself. You connect it to an email sending service, and that service delivers them.
+useCases:
+  - send-newsletters
+goodFor:
+  - Large lists where a per-subscriber fee has become expensive
+  - People who already rent a server, or know someone who can set one up
+  - Keeping your subscriber data entirely under your own control
+skipIf:
+  - You have never used the command line and have nobody to help
+  - You want to sign up and send your first email today
+  - You want the project itself to host it for you, because it does not offer that
+catch: >-
+  There is no official hosted version. You have to run a server and a database, and
+  connect a separate email sending service, before you can send anything.
+setupLevel: technical
+setupNotes: |-
+  The project documents two ways to install it, and both use the command line. One is to download the program and run it next to a PostgreSQL database (PostgreSQL is a free database program). The other is Docker, a tool that packages software so it runs the same on any server.
+
+  The project's site lists other companies that offer one-click hosting, and states that it has no affiliation with them. We have not assessed those companies.
+costNotes: |-
+  The software has no license fee and no limit on subscribers.
+
+  You pay for three things around it: a server to run it on, a database (which can live on the same server), and an email sending service, which charges by the number of emails sent. The project does not publish prices for any of these, because they come from other companies.
+platforms:
+  - self-hosted
+replaces:
+  - name: Mailchimp
+    difference: You run listmonk yourself and bring your own sending service. Nothing is hosted for you.
+licenseSummary: >-
+  AGPL version 3. You may use it freely, including for business. If you change the code
+  and let other people use your changed version over the internet, you must share your changes.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Try the live demo
+  url: https://demo.listmonk.app/
+sources:
+  - https://github.com/knadh/listmonk
+  - https://github.com/knadh/listmonk/blob/master/LICENSE
+  - https://listmonk.app/
+  - https://listmonk.app/docs/installation/
+lastChecked: 2026-12-23
+status: draft

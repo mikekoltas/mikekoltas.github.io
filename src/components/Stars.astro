@@ -1,0 +1,24 @@
+---
+import { formatNumber, formatStars } from '../lib/format';
+
+interface Props {
+  stars: number | null;
+  full?: boolean;
+}
+const { stars, full = false } = Astro.props;
+---
+
+<span class="inline-flex items-center gap-1 whitespace-nowrap font-semibold tabular-nums">
+  <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15" fill="currentColor">
+    <path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"></path>
+  </svg>
+  {
+    stars === null ? (
+      <span class="font-normal text-muted">Stars not fetched yet</span>
+    ) : (
+      <span>
+        {full ? formatNumber(stars) : formatStars(stars)} <span class="font-normal">stars</span>
+      </span>
+    )
+  }
+</span>

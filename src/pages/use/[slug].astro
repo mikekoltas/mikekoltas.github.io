@@ -1,0 +1,193 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolCard from '../../components/ToolCard.astro';
+import SetupBadge from '../../components/SetupBadge.astro';
+import Stars from '../../components/Stars.astro';
+import { getCatalog, type UseCase } from '../../lib/catalog';
+import { PLATFORM_LABEL, SETUP_LABEL } from '../../lib/format';
+import { PLATFORMS, SETUP_LEVELS } from '../../lib/schemas';
+
+export async function getStaticPaths() {
+  const { useCases } = await getCatalog();
+  return useCases.map((useCase) => ({ params: { slug: useCase.slug }, props: { useCase } }));
+}
+
+interface Props {
+  useCase: UseCase;
+}
+const { useCase } = Astro.props;
+const { tools, startHereTool } = useCase;
+const platforms = PLATFORMS.filter((p) => tools.some((t) => t.platforms.includes(p)));
+const toolWord = tools.length === 1 ? 'tool' : 'tools';
+---
+
+<BaseLayout
+  title={`${useCase.title}: open source tools ranked by stars`}
+  description={`${tools.length} open source ${toolWord} to ${useCase.title.toLowerCase()}, ranked by GitHub stars, with setup difficulty, real costs and the main catch for each.`}
+>
+  <p class="eyebrow"><a href="/#jobs" class="text-muted">Jobs</a></p>
+  <h1 class="mt-2 text-[2.3rem] sm:text-5xl">{useCase.title}</h1>
+  <p class="mt-5 text-lg">{useCase.intro}</p>
+
+  <section aria-labelledby="how-to-choose" class="mt-8">
+    <h2 id="how-to-choose" class="text-2xl">What to consider</h2>
+    <div class="prose-block mt-2">{useCase.howToChoose.split(/\n\s*\n/).map((p) => <p>{p}</p>)}</div>
+  </section>
+
+  {
+    startHereTool && (
+      <section aria-labelledby="start-here" class="mt-10 rounded-md border-2 border-accent bg-surface p-5">
+        <h2 id="start-here" class="eyebrow font-sans text-accent">
+          Start here
+        </h2>
+        <p class="mt-2 font-serif text-[1.7rem] font-semibold leading-tight">
+          <a href={startHereTool.url} class="text-ink">
+            {startHereTool.name}
+          </a>
+        </p>
+        <p class="mt-2">{useCase.startHereReason}</p>
+        <p class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-[0.88rem]">
+          <SetupBadge level={startHereTool.setupLevel} />
+          <Stars stars={startHereTool.stars} />
+          <span class="text-muted">Number {tools.indexOf(startHereTool) + 1} by stars in the list below</span>
+        </p>
+      </section>
+    )
+  }
+
+  <section aria-labelledby="all-tools" class="mt-12">
+    <h2 id="all-tools" class="text-3xl">
+      {tools.length === 1 ? 'The one tool so far' : `All ${tools.length} tools, most stars first`}
+    </h2>
+
+    {/* The controls only work with JavaScript, so they stay hidden until the script below runs. */}
+    <form data-view-form hidden class="mt-5 grid gap-4 rounded-md bg-surface p-4 text-[0.92rem] sm:grid-cols-2">
+      <div>
+        <label for="sort" class="block font-semibold">Sort by</label>
+        <select id="sort" name="sort" class="field mt-1 w-full">
+          <option value="stars">Most stars</option>
+          <option value="updated">Recently updated</option>
+          <option value="setup">Easiest setup</option>
+        </select>
+      </div>
+      <fieldset>
+        <legend class="font-semibold">Setup level</legend>
+        <div class="mt-1 flex flex-wrap gap-x-4">
+          {
+            SETUP_LEVELS.map((level) => (
+              <label class="flex min-h-[2.9rem] items-center gap-2">
+                <input type="checkbox" name="setup" value={level} class="size-5 accent-accent" />
+                {SETUP_LABEL[level]}
+              </label>
+            ))
+          }
+        </div>
+      </fieldset>
+      <div>
+        <label for="commercial" class="block font-semibold">Commercial use</label>
+        <select id="commercial" name="commercial" class="field mt-1 w-full">
+          <option value="">Any</option>
+          <option value="yes">Allowed</option>
+          <option value="limited">Limited</option>
+          <option value="no">Not allowed</option>
+          <option value="check">Needs checking</option>
+        </select>
+      </div>
+      <div>
+        <label for="platform" class="block font-semibold">Runs on</label>
+        <select id="platform" name="platform" class="field mt-1 w-full">
+          <option value="">Anything</option>
+          {platforms.map((p) => <option value={p}>{PLATFORM_LABEL[p]}</option>)}
+        </select>
+      </div>
+    </form>
+
+    <p class="mt-4 text-[0.92rem] text-muted" data-result-count role="status" aria-live="polite">
+      Showing all {tools.length} {toolWord}.
+    </p>
+
+    <ol class="mt-2 border-b border-rule" data-tool-list>
+      {tools.map((tool, i) => <ToolCard tool={tool} rank={i + 1} />)}
+    </ol>
+
+    <div data-empty hidden class="notice mt-4">
+      <p class="font-semibold">No tools match those choices.</p>
+      <p class="mt-1">Try removing a filter. Setup level is usually the one that narrows the list most.</p>
+      <button type="button" class="button mt-3" data-reset>Show all tools</button>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  import { applyView, isDefaultView, parseView, serializeView, type ListView, type Rankable } from '../../lib/ranking';
+
+  const form = document.querySelector<HTMLFormElement>('[data-view-form]');
+  const list = document.querySelector<HTMLElement>('[data-tool-list]');
+  const count = document.querySelector<HTMLElement>('[data-result-count]');
+  const empty = document.querySelector<HTMLElement>('[data-empty]');
+
+  if (form && list && count && empty) {
+    type Item = Rankable & { el: HTMLElement };
+    const items: Item[] = [...list.querySelectorAll<HTMLElement>('[data-tool]')].map((el) => ({
+      el,
+      name: el.dataset.name ?? '',
+      stars: el.dataset.stars ? Number(el.dataset.stars) : null,
+      pushedAt: el.dataset.pushed || null,
+      setupLevel: el.dataset.setup as Rankable['setupLevel'],
+      commercialUse: el.dataset.commercial ?? '',
+      platforms: (el.dataset.platforms ?? '').split(' '),
+    }));
+    const sortNames = { stars: 'most stars first', updated: 'most recently updated first', setup: 'easiest setup first' };
+
+    const readForm = (): ListView => {
+      const data = new FormData(form);
+      return parseView(
+        new URLSearchParams({
+          sort: String(data.get('sort') ?? ''),
+          setup: data.getAll('setup').join(','),
+          commercial: String(data.get('commercial') ?? ''),
+          platform: String(data.get('platform') ?? ''),
+        }),
+      );
+    };
+
+    const writeForm = (view: ListView) => {
+      (form.elements.namedItem('sort') as HTMLSelectElement).value = view.sort;
+      (form.elements.namedItem('commercial') as HTMLSelectElement).value = view.commercial ?? '';
+      (form.elements.namedItem('platform') as HTMLSelectElement).value = view.platform ?? '';
+      form.querySelectorAll<HTMLInputElement>('input[name="setup"]').forEach((box) => {
+        box.checked = view.setup.includes(box.value as Rankable['setupLevel']);
+      });
+    };
+
+    const render = (view: ListView, updateAddress: boolean) => {
+      const shown = applyView(items, view);
+      for (const item of items) item.el.hidden = !shown.includes(item);
+      list.append(...shown.map((item) => item.el));
+      list.hidden = shown.length === 0;
+      empty.hidden = shown.length > 0;
+      const note = view.sort === 'stars' ? '' : ' The numbers still show each tool’s position by stars.';
+      count.textContent =
+        shown.length === items.length && isDefaultView(view)
+          ? `Showing all ${items.length} tools.`
+          : `Showing ${shown.length} of ${items.length} tools, ${sortNames[view.sort]}.${note}`;
+      if (updateAddress) {
+        const query = serializeView(view);
+        history.replaceState(null, '', query ? `?${query}` : location.pathname);
+      }
+    };
+
+    const initial = parseView(location.search);
+    writeForm(initial);
+    render(initial, false);
+    form.hidden = false;
+    form.addEventListener('change', () => render(readForm(), true));
+    form.addEventListener('submit', (event) => event.preventDefault());
+    empty.querySelector('[data-reset]')?.addEventListener('click', () => {
+      const cleared = parseView('');
+      writeForm(cleared);
+      render(cleared, true);
+      form.querySelector<HTMLElement>('select')?.focus();
+    });
+  }
+</script>

@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolCard from '../../components/ToolCard.astro';
+import { getCatalog, type PaidTool } from '../../lib/catalog';
+
+export async function getStaticPaths() {
+  const { paidTools } = await getCatalog();
+  return paidTools.map((paid) => ({ params: { slug: paid.slug }, props: { paid } }));
+}
+
+interface Props {
+  paid: PaidTool;
+}
+const { paid } = Astro.props;
+const n = paid.alternatives.length;
+---
+
+<BaseLayout
+  title={`Open source alternatives to ${paid.name}`}
+  description={`${n} open source ${n === 1 ? 'tool' : 'tools'} that can replace ${paid.name}, ranked by GitHub stars, with setup difficulty, real costs and the main catch for each.`}
+>
+  <p class="eyebrow"><a href="/alternatives/" class="text-muted">Free alternatives</a></p>
+  <h1 class="mt-2 text-[2.3rem] sm:text-5xl">Open source alternatives to {paid.name}</h1>
+  <p class="mt-5 text-lg">
+    {n === 1 ? 'One open source tool' : `${n} open source tools`} that can do the job you use {paid.name} for, most
+    GitHub stars first. None is an exact copy, so each one notes the difference that matters most.
+  </p>
+  <p class="mt-3 text-[0.92rem] text-muted">
+    {paid.name} is a trademark of its owner. We have no connection with it.
+  </p>
+
+  <ol class="mt-8 border-b border-rule">
+    {paid.alternatives.map((a, i) => <ToolCard tool={a.tool} rank={i + 1} note={a.difference} headingLevel="h2" />)}
+  </ol>
+</BaseLayout>

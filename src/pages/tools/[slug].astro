@@ -1,0 +1,239 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolCard from '../../components/ToolCard.astro';
+import SetupBadge from '../../components/SetupBadge.astro';
+import Stars from '../../components/Stars.astro';
+import { getCatalog, type Tool } from '../../lib/catalog';
+import {
+  COMMERCIAL_LABEL,
+  PLATFORM_LABEL,
+  SETUP_MEANING,
+  formatDate,
+  formatMonth,
+  formatNumber,
+  isPossiblyInactive,
+  slugify,
+} from '../../lib/format';
+
+export async function getStaticPaths() {
+  const { tools } = await getCatalog();
+  return tools.map((tool) => ({ params: { slug: tool.slug }, props: { tool } }));
+}
+
+interface Props {
+  tool: Tool;
+}
+const { tool } = Astro.props;
+const { useCases } = await getCatalog();
+const myUseCases = useCases.filter((u) => tool.useCases.includes(u.slug));
+const related = myUseCases.map((u) => ({ useCase: u, tools: u.tools.filter((t) => t.slug !== tool.slug) }));
+const archived = tool.github?.archived ?? false;
+const inactive = !archived && isPossiblyInactive(tool.pushedAt);
+---
+
+<BaseLayout title={`${tool.name}: what it does, setup, cost and the catch`} description={tool.summary}>
+  <p class="eyebrow">
+    {
+      myUseCases.map((u, i) => (
+        <>
+          {i > 0 && ' · '}
+          <a href={u.url} class="text-muted">
+            {u.title}
+          </a>
+        </>
+      ))
+    }
+  </p>
+  <h1 class="mt-2 text-[2.3rem] sm:text-5xl">
+    {tool.name}
+    {tool.status === 'draft' && <span class="tag ml-2 align-middle font-sans text-technical">Draft</span>}
+  </h1>
+  <p class="mt-4 text-xl">{tool.summary}</p>
+
+  <p class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-[0.92rem]">
+    <SetupBadge level={tool.setupLevel} />
+    <Stars stars={tool.stars} full />
+    <span class="text-muted">
+      {tool.isOpenSource ? COMMERCIAL_LABEL[tool.commercialUse] : 'Not open source. ' + COMMERCIAL_LABEL[tool.commercialUse]}
+    </span>
+  </p>
+
+  {
+    archived && (
+      <p class="notice mt-6">
+        <strong>This project is archived.</strong> Its makers have stopped work on it and it will get no fixes or
+        security updates. Look at the other tools for this job first.
+      </p>
+    )
+  }
+  {
+    inactive && tool.pushedAt && (
+      <p class="notice mt-6">
+        <strong>Possibly inactive.</strong> The code has not changed since {formatMonth(tool.pushedAt)}. Some finished
+        tools rarely need changes, so check the project's own site before relying on it.
+      </p>
+    )
+  }
+  {
+    tool.github?.renamedTo && (
+      <p class="notice mt-6">
+        This project has moved on GitHub to <strong>{tool.github.renamedTo}</strong>. The links below go to the new
+        home.
+      </p>
+    )
+  }
+
+  <div class="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
+    <a href={tool.firstStep.url} class="button" rel="noopener" data-first-step>
+      {tool.firstStep.label}
+      <span aria-hidden="true">&rarr;</span>
+    </a>
+    <a href={tool.githubUrl} rel="noopener">View the code on GitHub</a>
+  </div>
+  <p class="mt-2 text-[0.85rem] text-muted">Both links go to the project's own pages. We are not paid for either.</p>
+
+  <section class="mt-10 border-l-4 border-technical bg-surface p-5" aria-labelledby="catch">
+    <h2 id="catch" class="eyebrow font-sans text-technical">The catch</h2>
+    <p class="mt-2 text-lg">{tool.catch}</p>
+  </section>
+
+  <section class="mt-10" aria-labelledby="what">
+    <h2 id="what" class="text-2xl">What it does</h2>
+    <div class="prose-block mt-2">{tool.description.split(/\n\s*\n/).map((p) => <p>{p}</p>)}</div>
+  </section>
+
+  <div class="mt-10 grid gap-8 sm:grid-cols-2">
+    <section aria-labelledby="good-for">
+      <h2 id="good-for" class="text-2xl">Good for</h2>
+      <ul class="mt-2 list-disc space-y-1 pl-5">{tool.goodFor.map((item) => <li>{item}</li>)}</ul>
+    </section>
+    <section aria-labelledby="skip-if">
+      <h2 id="skip-if" class="text-2xl">Skip it if</h2>
+      <ul class="mt-2 list-disc space-y-1 pl-5">{tool.skipIf.map((item) => <li>{item}</li>)}</ul>
+    </section>
+  </div>
+
+  <section class="mt-10" aria-labelledby="setup">
+    <h2 id="setup" class="text-2xl">Setup</h2>
+    <p class="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1">
+      <SetupBadge level={tool.setupLevel} />
+      <span class="text-[0.92rem] text-muted">{SETUP_MEANING[tool.setupLevel]}</span>
+    </p>
+    <div class="prose-block mt-3">{tool.setupNotes.split(/\n\s*\n/).map((p) => <p>{p}</p>)}</div>
+    <p class="mt-3 text-[0.92rem] text-muted">
+      Runs on: {tool.platforms.map((p) => PLATFORM_LABEL[p]).join(', ')}.
+    </p>
+  </section>
+
+  <section class="mt-10" aria-labelledby="cost">
+    <h2 id="cost" class="text-2xl">What it really costs</h2>
+    <div class="prose-block mt-2">{tool.costNotes.split(/\n\s*\n/).map((p) => <p>{p}</p>)}</div>
+  </section>
+
+  {
+    tool.replaces.length > 0 && (
+      <section class="mt-10" aria-labelledby="replaces">
+        <h2 id="replaces" class="text-2xl">Paid tools it can replace</h2>
+        <ul class="mt-2 space-y-2">
+          {tool.replaces.map((r) => (
+            <li>
+              <a href={`/alternatives/${slugify(r.name)}/`} class="font-semibold">
+                {r.name}
+              </a>
+              {r.difference && <span>. {r.difference}</span>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  <section class="mt-10" aria-labelledby="license">
+    <h2 id="license" class="text-2xl">License</h2>
+    {
+      !tool.isOpenSource && (
+        <p class="notice mt-3">
+          <strong>This is not open source.</strong> You can read the code, but the license restricts what you may do
+          with it.
+        </p>
+      )
+    }
+    <p class="mt-2">{tool.licenseSummary}</p>
+    <p class="mt-2 text-[0.92rem] text-muted">
+      {COMMERCIAL_LABEL[tool.commercialUse]}.
+      {tool.github?.license && tool.github.license !== 'NOASSERTION' && ` GitHub lists the license as ${tool.github.license}.`}
+      This is a plain-English summary, not legal advice.
+    </p>
+  </section>
+
+  <section class="mt-10" aria-labelledby="facts">
+    <h2 id="facts" class="text-2xl">Activity</h2>
+    <dl class="mt-3 grid grid-cols-[auto_1fr] gap-x-6 gap-y-1 text-[0.95rem]">
+      {
+        tool.github ? (
+          <>
+            <dt class="text-muted">GitHub stars</dt>
+            <dd class="tabular-nums">{formatNumber(tool.github.stars)}</dd>
+            <dt class="text-muted">Code last changed</dt>
+            <dd>
+              <time datetime={tool.github.pushedAt}>{formatDate(tool.github.pushedAt)}</time>
+            </dd>
+            <dt class="text-muted">Numbers fetched</dt>
+            <dd>
+              <time datetime={tool.github.fetchedAt}>{formatDate(tool.github.fetchedAt)}</time>
+            </dd>
+          </>
+        ) : (
+          <>
+            <dt class="text-muted">GitHub numbers</dt>
+            <dd>Not fetched yet</dd>
+          </>
+        )
+      }
+      {
+        tool.growth && (
+          <>
+            <dt class="text-muted">Star growth</dt>
+            <dd class="tabular-nums">
+              {tool.growth.gained >= 0 ? '+' : ''}
+              {formatNumber(tool.growth.gained)} in {tool.growth.days} days
+            </dd>
+          </>
+        )
+      }
+      <dt class="text-muted">Entry last checked</dt>
+      <dd>
+        <time datetime={tool.lastChecked.toISOString()}>{formatDate(tool.lastChecked)}</time>
+      </dd>
+    </dl>
+    {tool.starsNote && <p class="notice mt-4">{tool.starsNote}</p>}
+    <details class="mt-4 text-[0.92rem]">
+      <summary class="cursor-pointer py-2 text-accent underline">Sources we used to check this entry</summary>
+      <ul class="mt-1 list-disc space-y-1 break-words pl-5">
+        {tool.sources.map((source) => <li><a href={source} rel="noopener">{source.replace(/^https:\/\//, '')}</a></li>)}
+      </ul>
+      <p class="mt-2 text-muted">
+        We have not tested this tool ourselves. What we say comes from the project's own documentation and license.
+      </p>
+    </details>
+  </section>
+
+  {
+    related.map(
+      ({ useCase, tools }) =>
+        tools.length > 0 && (
+          <section class="mt-12" aria-labelledby={`related-${useCase.slug}`}>
+            <h2 id={`related-${useCase.slug}`} class="text-2xl">
+              Other tools to {useCase.title.toLowerCase()}
+            </h2>
+            <ul class="mt-3 border-b border-rule">
+              {tools.map((t) => <ToolCard tool={t} />)}
+            </ul>
+            <p class="mt-3 text-[0.95rem]">
+              <a href={useCase.url}>See the full ranked list</a>
+            </p>
+          </section>
+        ),
+    )
+  }
+</BaseLayout>

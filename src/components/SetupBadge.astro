@@ -1,0 +1,26 @@
+---
+import { SETUP_LABEL } from '../lib/format';
+import type { SetupLevel } from '../lib/schemas';
+
+interface Props {
+  level: SetupLevel;
+}
+const { level } = Astro.props;
+const filled = { easy: 1, medium: 2, technical: 3 }[level];
+const colour = { easy: 'text-easy', medium: 'text-medium', technical: 'text-technical' }[level];
+---
+
+{/* Text always carries the meaning. The bars and colour only reinforce it. */}
+<span class:list={['tag', colour]}>
+  <span class="flex items-end gap-[2px]" aria-hidden="true">
+    {
+      [1, 2, 3].map((n) => (
+        <span
+          class:list={['block w-[4px] rounded-[1px] border border-current', n <= filled && 'bg-current']}
+          style={`height:${4 + n * 3}px`}
+        />
+      ))
+    }
+  </span>
+  <span>{SETUP_LABEL[level]} setup</span>
+</span>

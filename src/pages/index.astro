@@ -1,0 +1,69 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SearchForm from '../components/SearchForm.astro';
+import { site } from '../../site.config';
+import { getCatalog } from '../lib/catalog';
+
+const { useCases, paidTools } = await getCatalog();
+---
+
+<BaseLayout title={site.name} description={site.description}>
+  <h1 class="max-w-2xl text-[2.3rem] sm:text-5xl">{site.tagline}</h1>
+  <p class="mt-4 max-w-xl text-lg text-muted">
+    Free, open source tools for creators and one-person businesses, explained in plain English. Each one comes with
+    its real costs and its main catch.
+  </p>
+
+  <div class="mt-8 max-w-xl">
+    <SearchForm large />
+  </div>
+
+  <section aria-labelledby="jobs" class="mt-14">
+    <h2 id="jobs" class="eyebrow scroll-mt-6 font-sans">What do you need to get done?</h2>
+    {
+      useCases.length === 0 ? (
+        <p class="mt-4 border-t border-rule pt-5">Nothing has been published yet. Please check back soon.</p>
+      ) : (
+        <ol class="mt-3">
+          {useCases.map((useCase, i) => (
+            <li class="flex gap-4 border-t border-rule py-5 last:border-b">
+              <span class="w-7 shrink-0 font-serif text-2xl font-medium tabular-nums text-muted" aria-hidden="true">
+                {i + 1}
+              </span>
+              <div>
+                <h3 class="text-2xl">
+                  <a href={useCase.url} class="text-ink decoration-rule hover:decoration-accent">
+                    {useCase.title}
+                  </a>
+                </h3>
+                <p class="mt-1 text-[0.95rem] text-muted">
+                  {useCase.tools.length} {useCase.tools.length === 1 ? 'tool' : 'tools'}, ranked by GitHub stars
+                </p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      )
+    }
+  </section>
+
+  {
+    paidTools.length > 0 && (
+      <section aria-labelledby="alternatives" class="mt-14">
+        <h2 id="alternatives" class="eyebrow font-sans">Find a free alternative to...</h2>
+        <ul class="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-lg">
+          {paidTools.slice(0, 12).map((paid) => (
+            <li>
+              <a href={paid.url} class="inline-block py-1">
+                {paid.name}
+              </a>
+            </li>
+          ))}
+        </ul>
+        <p class="mt-3 text-[0.95rem]">
+          <a href="/alternatives/">See every paid tool we cover</a>
+        </p>
+      </section>
+    )
+  }
+</BaseLayout>

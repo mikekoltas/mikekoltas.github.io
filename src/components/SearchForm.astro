@@ -1,0 +1,22 @@
+---
+interface Props {
+  id?: string;
+  value?: string;
+  large?: boolean;
+}
+const { id = 'q', large = false } = Astro.props;
+---
+
+<form action="/search/" method="get" role="search" class="flex flex-col gap-2 sm:flex-row">
+  <label for={id} class="sr-only">Search tools, jobs and paid tools to replace</label>
+  <input
+    type="search"
+    id={id}
+    name="q"
+    class:list={['field min-w-0 flex-1', large && 'sm:text-lg']}
+    placeholder="Try &quot;newsletter&quot; or &quot;Mailchimp&quot;"
+    autocomplete="off"
+    data-search-input
+  />
+  <button type="submit" class="button">Search</button>
+</form>

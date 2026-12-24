@@ -1,0 +1,57 @@
+repo: pentacent/keila
+slug: keila
+name: Keila
+summary: A simple newsletter tool for sending campaigns and making sign-up forms. Use the low-cost hosted version or run it yourself.
+description: |-
+  Keila sends newsletters and builds the sign-up forms people use to join your list. You can write emails in a visual editor, in Markdown (a simple way of formatting plain text) or as plain text.
+
+  The project describes itself as an alternative to tools like Mailchimp. It keeps to the basics: lists, campaigns, forms, segments (groups of subscribers) and statistics, which you can switch off if you would rather not track readers.
+
+  The developer runs a hosted version called Keila Cloud. You can also run Keila on your own server.
+useCases:
+  - send-newsletters
+goodFor:
+  - A first newsletter where you want few options and a clear screen
+  - People who would rather not track every open and click
+  - Lists with many contacts that you email only now and then, because the hosted price is based on emails sent
+skipIf:
+  - You need a free hosted plan
+  - You want multi-step automated email sequences
+  - You want long-established software, since Keila is still on version numbers below 1.0
+catch: >-
+  We found no free plan on the hosted version's pricing page, and running Keila yourself
+  means using Docker on a server.
+setupLevel: easy
+setupNotes: |-
+  We rate Keila "Easy" because of Keila Cloud, the official hosted version. You create an account in a browser and can send with Keila's own delivery or connect your own.
+
+  Running it yourself is a Technical job. The official route is Docker (a tool that packages software so it runs the same on any server) together with a PostgreSQL database.
+costNotes: |-
+  Keila Cloud started at 8 euros a month for 2,000 emails a month with unlimited contacts when we checked on 23 December 2026. Higher plans allow more emails.
+
+  If you run it yourself, there is no license fee. You pay for a server, and you need an email account or a sending service to deliver the emails. The project does not publish prices for those.
+platforms:
+  - web
+  - self-hosted
+replaces:
+  - name: Mailchimp
+    difference: Keila is much smaller and simpler. The hosted price is based on emails sent, not on how many contacts you have.
+  - name: Brevo
+    difference: Keila only does newsletters and sign-up forms. It has no text messaging, chat or sales tools.
+licenseSummary: >-
+  AGPL version 3. You may use it freely, including for business. If you change the code and
+  let others use your version over the internet, you must share your changes. One folder of
+  code used only for the hosted service, and the logo, are excluded and may not be reused.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Create a Keila Cloud account
+  url: https://app.keila.io/auth/register
+sources:
+  - https://github.com/pentacent/keila
+  - https://github.com/pentacent/keila/blob/main/LICENSE.md
+  - https://github.com/pentacent/keila/blob/main/extra/README.md
+  - https://www.keila.io/pricing
+  - https://www.keila.io/docs/installation/
+lastChecked: 2026-12-23
+status: draft

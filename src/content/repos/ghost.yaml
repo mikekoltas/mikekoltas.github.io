@@ -1,0 +1,58 @@
+repo: TryGhost/Ghost
+slug: ghost
+name: Ghost
+summary: A website, blog and email newsletter in one, with paid memberships built in. Easy if you pay for hosting, technical if you don't.
+description: |-
+  Ghost is a publishing tool. You write a post once, and it can go on your website and out to your subscribers by email at the same time. Readers can sign up for free or pay you for a subscription.
+
+  It is more than a newsletter tool. You get a full website with it, so it suits people who want their writing to live somewhere public as well as in inboxes.
+
+  The organisation behind Ghost sells a hosted version called Ghost(Pro). You can also run the same software on your own server.
+useCases:
+  - send-newsletters
+goodFor:
+  - Writers who want a website and a newsletter in the same place
+  - Charging readers for a paid subscription
+  - People happy to pay a monthly hosting fee to avoid any technical setup
+skipIf:
+  - You only want to send emails and do not need a website
+  - You want a free hosted plan
+  - You plan to run it yourself but do not want to depend on one particular sending service
+catch: >-
+  The software is free, but the easy route is the paid hosted version. If you run it yourself,
+  Ghost's docs say newsletters can only be sent through one sending service, Mailgun.
+setupLevel: easy
+setupNotes: |-
+  We rate Ghost "Easy" because of Ghost(Pro), the official hosted version. You sign up in a browser and the Ghost team runs it for you. It is a paid subscription.
+
+  Running Ghost yourself is a Technical job. The official install guide uses the command line on a rented Linux server.
+costNotes: |-
+  Ghost(Pro) is a monthly or yearly subscription, and the price rises with your number of members. See the official pricing page for the current figures. We could not confirm them reliably on the day we checked.
+
+  If you run it yourself, there is no license fee. You pay for a server, and for a Mailgun account to send newsletters. According to Ghost's docs, Mailgun is the only bulk sending service it supports.
+platforms:
+  - web
+  - self-hosted
+replaces:
+  - name: Substack
+    difference: Ghost gives you a full website you control. You pay for hosting instead of using a free platform.
+  - name: Beehiiv
+    difference: Ghost is a website and publishing tool first. You can move it to your own server if you ever want to.
+licenseSummary: >-
+  MIT license. You may use, change and share it freely, including for business.
+  The Ghost name and logo are trademarks with their own rules.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: See the hosted plans on ghost.org
+  url: https://ghost.org/pricing/
+sources:
+  - https://github.com/TryGhost/Ghost
+  - https://github.com/TryGhost/Ghost/blob/main/LICENSE
+  - https://ghost.org/pricing/
+  - https://docs.ghost.org/install
+  - https://docs.ghost.org/hosting
+  - https://docs.ghost.org/faq/mailgun-newsletters
+  - https://ghost.org/trademark/
+lastChecked: 2026-12-23
+status: draft

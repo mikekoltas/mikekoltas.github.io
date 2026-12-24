@@ -1,0 +1,54 @@
+repo: phpList/phplist3
+slug: phplist
+name: phpList
+summary: A long-running newsletter manager that works on ordinary web hosting. There is a hosted version with a free account.
+description: |-
+  phpList manages subscriber lists and sends email campaigns. It handles sign-up pages, scheduling, bounced emails (ones that could not be delivered) and statistics.
+
+  It has been around for many years and runs on the common, inexpensive kind of web hosting that many small websites already use.
+
+  The company behind it also offers phpList Hosted, where they run it for you.
+useCases:
+  - send-newsletters
+goodFor:
+  - People who already pay for ordinary web hosting and want to use it for their newsletter
+  - Trying a hosted newsletter tool without paying first
+  - Plain, regular mailings to a list
+skipIf:
+  - You want a modern-looking editor and interface
+  - You want to install it yourself but are not comfortable editing a settings file
+  - You need automated email sequences
+catch: >-
+  It shows its age. Installing it yourself means uploading files, creating a database and
+  editing a settings file by hand.
+setupLevel: easy
+setupNotes: |-
+  We rate phpList "Easy" because of phpList Hosted, the official hosted version, which you use in a browser.
+
+  Installing it yourself is harder. According to the manual, you upload the files to your web host, create a database in your hosting control panel and edit a settings file. No command line is needed, but it takes care.
+costNotes: |-
+  phpList Hosted offers what its pricing page calls a "forever free" trial account. The page does not make that account's sending limits clear, so check before you import a large list. Paid plans started at 1 US dollar a month for up to 3,000 subscribers when we checked on 23 December 2026.
+
+  If you install it yourself, there is no license fee. You pay for web hosting, and you may want a separate sending service so your emails are less likely to land in spam folders.
+platforms:
+  - web
+  - self-hosted
+replaces:
+  - name: Mailchimp
+    difference: phpList is plainer and older in style. It can run on web hosting you may already have.
+licenseSummary: >-
+  AGPL version 3. You may use it freely, including for business. If you change the code
+  and let other people use your changed version over the internet, you must share your changes.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Open a free phpList Hosted account
+  url: https://www.phplist.com/
+sources:
+  - https://github.com/phpList/phplist3
+  - https://github.com/phpList/phplist3/blob/main/LICENSE
+  - https://www.phplist.com/pricing
+  - https://www.phplist.org/download-phplist/
+  - https://www.phplist.org/manual/books/phplist-manual/page/installing-phplist-manually
+lastChecked: 2026-12-23
+status: draft

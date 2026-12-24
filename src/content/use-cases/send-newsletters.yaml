@@ -1,0 +1,17 @@
+slug: send-newsletters
+title: Send newsletters
+order: 3
+intro: >-
+  These tools let you collect subscribers, write an email and send it to your whole list.
+  None charges a fee that grows with your list the way most paid newsletter services do,
+  but sending email is never completely free.
+howToChoose: |-
+  First decide who runs it. Several of these projects also sell a ready-made hosted version: you sign up in a browser and they look after everything. That is the easy route, and it costs a monthly fee. Running the software yourself removes that fee, but you need a server (a computer you rent that stays switched on) and the confidence to set it up.
+
+  Then check how the emails actually get sent. Most of these tools write and organise your newsletter but hand the sending to a separate email sending service, which charges by the number of emails. Each tool's page says what it needs.
+
+  Last, think about what else you want. Some of these only send newsletters. One is a whole website with paid memberships, and one lives inside WordPress.
+startHere: keila
+startHereReason: >-
+  Keila does one job, sending newsletters, and the project's own hosted version lets you
+  start in a browser without setting up a server or a separate sending service.

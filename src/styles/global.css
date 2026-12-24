@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-newsreader), Georgia, "Times New Roman", serif;
+}
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* Field-guide palette. Each colour is "light, dark". */
+  --color-paper: light-dark(#f7f2e8, #181613);
+  --color-surface: light-dark(#fffdf8, #221f1a);
+  --color-ink: light-dark(#1c1915, #efe9dd);
+  --color-muted: light-dark(#5a5247, #b8af9f);
+  --color-rule: light-dark(#d6ccb9, #3d382f);
+  --color-accent: light-dark(#1d5c3f, #8fd3a8);
+  --color-on-accent: light-dark(#ffffff, #10261a);
+  --color-easy: light-dark(#1d5c3f, #8fd3a8);
+  --color-medium: light-dark(#7a4a00, #f0bd6a);
+  --color-technical: light-dark(#96301f, #f2a393);
+  --color-notice: light-dark(#fbeed3, #3a2d14);
+  --color-notice-ink: light-dark(#4d3600, #f6dfae);
+}
+
+@layer base {
+  :root {
+    color-scheme: light dark;
+  }
+  html {
+    font-size: 106.25%; /* 17px: comfortable for reading */
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-serif);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  a {
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+  }
+  a:hover {
+    text-decoration-thickness: 2px;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  [hidden] {
+    display: none !important;
+  }
+}
+
+@layer components {
+  /* Small capitals label used above sections, like a guidebook running head. */
+  .eyebrow {
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+  }
+  .prose-block > * + * {
+    margin-top: 0.9em;
+  }
+  .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.9rem;
+    padding: 0.6rem 1.15rem;
+    border: 2px solid var(--color-accent);
+    border-radius: 0.3rem;
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .button:hover {
+    filter: brightness(1.12);
+  }
+  .button-quiet {
+    background: transparent;
+    color: var(--color-accent);
+  }
+  .field {
+    min-height: 2.9rem;
+    padding: 0.5rem 0.8rem;
+    border: 1.5px solid var(--color-muted);
+    border-radius: 0.3rem;
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font: inherit;
+  }
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.08rem 0.5rem;
+    border: 1.5px solid currentColor;
+    border-radius: 0.25rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .notice {
+    padding: 0.85rem 1rem;
+    border-left: 4px solid var(--color-medium);
+    background: var(--color-notice);
+    color: var(--color-notice-ink);
+  }
+  .notice a {
+    color: inherit;
+  }
+}

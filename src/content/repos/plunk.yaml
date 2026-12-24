@@ -1,0 +1,53 @@
+repo: useplunk/plunk
+slug: plunk
+name: Plunk
+summary: Newsletters, automated emails and app emails in one place, priced per email sent. Built mainly for people who make software.
+description: |-
+  Plunk is an email platform with three parts: campaigns (newsletters sent to many people), workflows (emails sent automatically after something happens) and transactional email (one-off messages such as receipts, sent by an app).
+
+  It keeps your contacts, lets you group them, and shows opens and clicks.
+
+  The project compares itself to email services aimed at developers. You can use it for a newsletter without writing code, but much of its documentation assumes you are building a product.
+useCases:
+  - send-newsletters
+goodFor:
+  - A small list, since the hosted free plan covers 1,000 emails a month
+  - People who run an app or online product and want its emails and newsletter together
+  - Paying only for what you send, with no charge per contact
+skipIf:
+  - You only write a newsletter and want a tool made for writers
+  - You mind a Plunk badge on your emails, which the free plan adds
+  - You want to run it yourself without an Amazon Web Services account
+catch: >-
+  It is made first for software products, not newsletter writers. Running it yourself
+  requires an Amazon SES account, according to the project's docs.
+setupLevel: easy
+setupNotes: |-
+  We rate Plunk "Easy" because of the official hosted version at useplunk.com, which you use in a browser.
+
+  Running it yourself is a Technical job. The docs list Docker (a tool that packages software so it runs the same on any server), an account with Amazon SES (Amazon's email sending service) and a domain name with several subdomains.
+costNotes: |-
+  When we checked on 23 December 2026, the hosted free plan included 1,000 emails a month and put a Plunk badge on them. Beyond that the price was 0.001 euros per email, which is 1 euro per 1,000 emails, with no limit on contacts.
+
+  If you run it yourself, there is no license fee. You pay for a server and for Amazon SES, which charges by the number of emails sent.
+platforms:
+  - web
+  - self-hosted
+replaces:
+  - name: Mailchimp
+    difference: Plunk charges per email sent, not per contact, and is built first for software products.
+licenseSummary: >-
+  AGPL version 3. You may use it freely, including for business. If you change the code
+  and let other people use your changed version over the internet, you must share your changes.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: See the free plan on useplunk.com
+  url: https://www.useplunk.com/pricing
+sources:
+  - https://github.com/useplunk/plunk
+  - https://github.com/useplunk/plunk/blob/next/LICENSE
+  - https://www.useplunk.com/pricing
+  - https://docs.useplunk.com/self-hosting/introduction
+lastChecked: 2026-12-23
+status: draft

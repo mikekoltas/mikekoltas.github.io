@@ -1,0 +1,120 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SearchForm from '../components/SearchForm.astro';
+import ToolCard from '../components/ToolCard.astro';
+import { getCatalog } from '../lib/catalog';
+
+const { tools, useCases, paidTools } = await getCatalog();
+const titleOf = new Map(useCases.map((u) => [u.slug, u.title]));
+const haystack = (...parts: string[]) => parts.join(' ').toLowerCase();
+---
+
+<BaseLayout title="Search" description="Search the directory by tool name, job, or the paid tool you want to replace." noindex>
+  <h1 class="text-[2.3rem] sm:text-5xl">Search</h1>
+  <div class="mt-6 max-w-xl"><SearchForm /></div>
+
+  <p class="mt-6 text-[0.92rem] text-muted" data-search-status role="status" aria-live="polite">
+    Everything in the directory is listed below.
+  </p>
+
+  <div data-search-none hidden class="notice mt-4">
+    <p class="font-semibold">Nothing matched that search.</p>
+    <p class="mt-1">
+      Try a shorter word, the job you want done, or the name of a paid tool you want to replace. You can also
+      <a href="/#jobs">browse by job</a>.
+    </p>
+  </div>
+
+  {
+    useCases.length > 0 && (
+      <section class="mt-8" data-search-group aria-labelledby="s-jobs">
+        <h2 id="s-jobs" class="eyebrow font-sans">Jobs</h2>
+        <ul class="mt-2">
+          {useCases.map((u) => (
+            <li data-search={haystack(u.title, u.intro)} class="py-1 text-lg">
+              <a href={u.url}>{u.title}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+  {
+    paidTools.length > 0 && (
+      <section class="mt-8" data-search-group aria-labelledby="s-alt">
+        <h2 id="s-alt" class="eyebrow font-sans">Free alternatives to</h2>
+        <ul class="mt-2 flex flex-wrap gap-x-5">
+          {paidTools.map((p) => (
+            <li data-search={haystack(p.name, 'alternative')} class="py-1 text-lg">
+              <a href={p.url}>{p.name}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+  {
+    tools.length > 0 && (
+      <section class="mt-8" data-search-group aria-labelledby="s-tools">
+        <h2 id="s-tools" class="eyebrow font-sans">Tools</h2>
+        <ul class="mt-2 border-b border-rule">
+          {tools.map((tool) => (
+            <ToolCard
+              tool={tool}
+              search={haystack(
+                tool.name,
+                tool.repo,
+                tool.summary,
+                tool.description,
+                ...tool.replaces.map((r) => r.name),
+                ...tool.useCases.map((s) => titleOf.get(s) ?? ''),
+                ...(tool.github?.topics ?? []),
+              )}
+            />
+          ))}
+        </ul>
+      </section>
+    )
+  }
+</BaseLayout>
+
+<script>
+  // Search runs entirely in the browser. Nothing typed here is sent anywhere.
+  const input = document.querySelector<HTMLInputElement>('[data-search-input]');
+  const status = document.querySelector<HTMLElement>('[data-search-status]');
+  const none = document.querySelector<HTMLElement>('[data-search-none]');
+  const groups = [...document.querySelectorAll<HTMLElement>('[data-search-group]')];
+
+  if (input && status && none) {
+    const run = (updateAddress: boolean) => {
+      const words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+      let total = 0;
+      for (const group of groups) {
+        let inGroup = 0;
+        for (const item of group.querySelectorAll<HTMLElement>('[data-search]')) {
+          const hit = words.every((word) => (item.dataset.search ?? '').includes(word));
+          item.hidden = !hit;
+          if (hit) inGroup++;
+        }
+        group.hidden = inGroup === 0;
+        total += inGroup;
+      }
+      none.hidden = total > 0;
+      status.textContent =
+        words.length === 0
+          ? 'Everything in the directory is listed below.'
+          : `${total} ${total === 1 ? 'result' : 'results'} for "${input.value.trim()}".`;
+      if (updateAddress) {
+        const q = input.value.trim();
+        history.replaceState(null, '', q ? `?q=${encodeURIComponent(q)}` : location.pathname);
+      }
+    };
+    input.value = new URLSearchParams(location.search).get('q') ?? '';
+    run(false);
+    input.addEventListener('input', () => run(true));
+    input.form?.addEventListener('submit', (event) => {
+      event.preventDefault();
+      run(true);
+    });
+  }
+</script>

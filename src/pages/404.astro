@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SearchForm from '../components/SearchForm.astro';
+import { getCatalog } from '../lib/catalog';
+
+const { useCases } = await getCatalog();
+---
+
+<BaseLayout title="Page not found" description="That page does not exist. Search the directory or browse by job." noindex>
+  <p class="eyebrow">Error 404</p>
+  <h1 class="mt-2 text-[2.3rem] sm:text-5xl">We can't find that page</h1>
+  <p class="mt-5 text-lg">
+    The link may be old, or the tool may have been removed from the directory. Search for what you need, or pick a job
+    below.
+  </p>
+  <div class="mt-6 max-w-xl"><SearchForm id="q-404" /></div>
+  {
+    useCases.length > 0 && (
+      <ul class="mt-8 border-b border-rule">
+        {useCases.map((u) => (
+          <li class="border-t border-rule py-3 text-lg">
+            <a href={u.url}>{u.title}</a>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+  <p class="mt-6"><a href="/">Go to the home page</a></p>
+</BaseLayout>

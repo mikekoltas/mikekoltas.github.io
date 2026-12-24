@@ -1,0 +1,57 @@
+repo: mailpoet/mailpoet
+slug: mailpoet
+name: MailPoet
+summary: Write and send newsletters from inside your WordPress dashboard. Only works if you have a WordPress site.
+description: |-
+  MailPoet is a plugin, which is an add-on you install into a WordPress website. Once installed, you build sign-up forms, manage subscribers and write newsletters without leaving WordPress.
+
+  It can email your subscribers automatically when you publish a new blog post, and send a welcome email to people who join. If you run a shop with WooCommerce, it can send shop emails too.
+
+  The plugin is free. The company behind it also sells paid plans that add features and a larger sending allowance.
+useCases:
+  - send-newsletters
+goodFor:
+  - Anyone whose website already runs on WordPress
+  - Emailing new blog posts to subscribers automatically
+  - Small online shops that use WooCommerce
+skipIf:
+  - You do not have a WordPress site and do not want one
+  - You need detailed statistics or advanced automation without paying, since those need a paid plan
+  - You would rather keep your newsletter separate from your website
+catch: >-
+  It only works inside WordPress, and several features, including detailed statistics,
+  need a paid plan.
+setupLevel: medium
+setupNotes: |-
+  You install it from the Plugins screen in your WordPress dashboard and follow a setup guide. There is no command line.
+
+  We rate it "Medium" and not "Easy" because you need a working WordPress site first, and you have to choose how your emails get sent.
+costNotes: |-
+  The plugin has no license fee. When we checked on 23 December 2026, the free Starter plan included MailPoet's own sending service, capped at 5,000 emails a month. It also limits how many subscribers you can have. See the pricing page for the current limit, which we could not confirm reliably.
+
+  You also need a WordPress site, which usually means paying for web hosting. Larger lists and some features need a paid MailPoet plan.
+platforms:
+  - wordpress
+replaces:
+  - name: Mailchimp
+    difference: MailPoet lives inside your WordPress dashboard and needs a WordPress site to work.
+licenseSummary: >-
+  GPL version 3, according to the plugin's own header. You may use it freely, including
+  for business. Some features are sold separately as a paid add-on, so not everything
+  MailPoet offers is in the free code.
+isOpenSource: true
+commercialUse: yes
+starsNote: >-
+  MailPoet is handed out through the WordPress plugin directory, not GitHub, so its
+  star count says little about how widely it is used.
+firstStep:
+  label: Get the plugin from WordPress.org
+  url: https://wordpress.org/plugins/mailpoet/
+sources:
+  - https://github.com/mailpoet/mailpoet
+  - https://github.com/mailpoet/mailpoet/blob/trunk/mailpoet/mailpoet.php
+  - https://github.com/mailpoet/mailpoet/blob/trunk/mailpoet/readme.txt
+  - https://wordpress.org/plugins/mailpoet/
+  - https://www.mailpoet.com/pricing/
+lastChecked: 2026-12-23
+status: draft

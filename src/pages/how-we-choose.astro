@@ -1,0 +1,128 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SetupBadge from '../components/SetupBadge.astro';
+import { SETUP_MEANING } from '../lib/format';
+import { SETUP_LEVELS } from '../lib/schemas';
+---
+
+<BaseLayout
+  title="How we choose and rank tools"
+  description="How tools are selected, how the ranking works, what the setup levels mean, where the numbers come from, and why nobody can pay to be listed."
+>
+  <h1 class="text-[2.3rem] sm:text-5xl">How we choose</h1>
+  <p class="mt-5 text-lg">
+    This is a small directory on purpose. It lists a handful of tools for each job, and tries to tell you plainly
+    whether you can actually use each one.
+  </p>
+
+  <section class="mt-10" aria-labelledby="selection">
+    <h2 id="selection" class="text-2xl">How tools are selected</h2>
+    <div class="prose-block mt-2">
+      <p>A tool is listed only if all of these are true:</p>
+      <ul class="list-disc space-y-1 pl-5">
+        <li>It is a working application you can use, not a building block for programmers.</li>
+        <li>The GitHub page is the project's own official home, not someone's copy.</li>
+        <li>It is still being looked after, or it is finished and still works.</li>
+        <li>It is useful to a creator, freelancer or one-person business.</li>
+      </ul>
+      <p>
+        For every tool we read the project's own description, its official documentation and the actual license file.
+        Each tool's page lists the sources used.
+      </p>
+      <p>
+        We leave out tutorials, lists of links, and anything meant for piracy, spam or getting around security.
+      </p>
+      <p>
+        <strong>We have not tested these tools ourselves.</strong> What we say about each one comes from what its
+        makers have published. Where that matters, the page says so.
+      </p>
+    </div>
+  </section>
+
+  <section class="mt-10" aria-labelledby="ranking">
+    <h2 id="ranking" class="text-2xl">How ranking works</h2>
+    <div class="prose-block mt-2">
+      <p>
+        Within each job, tools are ordered by their number of GitHub stars, highest first. A star is a bookmark: a
+        GitHub user clicks it to say "I am interested in this". If two tools have the same number, they are listed
+        alphabetically.
+      </p>
+      <p>
+        <strong>Stars measure popularity, not quality.</strong> An older project has had more time to collect them. A
+        tool aimed at programmers collects them faster than one aimed at everyone else. A tool with fewer stars may
+        suit you better, which is why every job also has a "Start here" pick chosen for beginners. That pick keeps its
+        true position in the ranked list.
+      </p>
+      <p>
+        Some projects do most of their work somewhere other than GitHub and only keep a copy there. Their star counts
+        understate how widely they are used. When that is the case, the tool's page says so.
+      </p>
+    </div>
+  </section>
+
+  <section class="mt-10" aria-labelledby="levels">
+    <h2 id="levels" class="text-2xl">What the setup levels mean</h2>
+    <p class="mt-2">Every tool carries one of three labels, so you can tell at a glance whether it is within reach.</p>
+    <dl class="mt-4 border-b border-rule">
+      {
+        SETUP_LEVELS.map((level) => (
+          <div class="flex flex-col gap-2 border-t border-rule py-4 sm:flex-row sm:items-center sm:gap-6">
+            <dt class="sm:w-44 sm:shrink-0">
+              <SetupBadge level={level} />
+            </dt>
+            <dd>{SETUP_MEANING[level]}</dd>
+          </div>
+        ))
+      }
+    </dl>
+    <p class="mt-4">
+      We judge by the easiest route the project officially supports. If a tool sits between two levels, it gets the
+      harder one.
+    </p>
+  </section>
+
+  <section class="mt-10" aria-labelledby="data">
+    <h2 id="data" class="text-2xl">Where the numbers come from</h2>
+    <div class="prose-block mt-2">
+      <p>
+        Star counts, the date the code last changed, and whether a project has been archived are fetched from GitHub's
+        official service once a day. Nobody types them in by hand. The date of the latest update is at the bottom of
+        every page.
+      </p>
+      <p>
+        If a project's code has not changed for 12 months, its page shows a "possibly inactive" notice. That is a
+        prompt to look closer, not a verdict. Some finished tools rarely need changes.
+      </p>
+      <p>
+        We will show how fast a tool is gaining stars only once we have at least 30 days of our own saved counts. We
+        never estimate.
+      </p>
+    </div>
+  </section>
+
+  <section class="mt-10" aria-labelledby="licenses">
+    <h2 id="licenses" class="text-2xl">Licenses, in plain English</h2>
+    <div class="prose-block mt-2">
+      <p>
+        A license is the set of rules for what you may do with a tool. "Open source" means anyone may use, change and
+        share it, including for business.
+      </p>
+      <p>
+        Some popular projects let you read their code but restrict commercial use, hosting or branding. Those are
+        "source available", not open source. If we list one, it is clearly marked and the restriction is explained.
+      </p>
+      <p>Our license notes are a summary to help you decide, not legal advice.</p>
+    </div>
+  </section>
+
+  <section class="mt-10" aria-labelledby="money">
+    <h2 id="money" class="text-2xl">Money</h2>
+    <div class="prose-block mt-2">
+      <p>
+        Nobody can pay to be listed, to rank higher, or to be the "Start here" pick. There are no ads, no sponsored
+        listings and no affiliate links. Links to tools go straight to the project's own pages.
+      </p>
+      <p>The site uses no cookies, trackers or analytics.</p>
+    </div>
+  </section>
+</BaseLayout>

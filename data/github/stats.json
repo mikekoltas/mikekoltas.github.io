@@ -1,0 +1,119 @@
+{
+  "repos": {
+    "knadh/listmonk": {
+      "archived": false,
+      "fetchedAt": "2026-12-23T23:31:04.522Z",
+      "forks": 2928,
+      "fullName": "knadh/listmonk",
+      "homepage": "https://listmonk.app",
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-23T19:04:15Z",
+      "stars": 24823,
+      "topics": [
+        "campaign",
+        "campaign-management",
+        "email-marketing",
+        "email-subscription",
+        "listmonk",
+        "mailing-list",
+        "newsletter",
+        "newsletter-management",
+        "newsletter-software",
+        "self-hosted",
+        "sms-gateway",
+        "smtp",
+        "transactional-emails"
+      ]
+    },
+    "mailpoet/mailpoet": {
+      "archived": false,
+      "fetchedAt": "2026-12-23T23:31:04.701Z",
+      "forks": 76,
+      "fullName": "mailpoet/mailpoet",
+      "homepage": "https://wordpress.org/plugins/mailpoet/",
+      "license": null,
+      "pushedAt": "2026-12-23T10:46:20Z",
+      "stars": 162,
+      "topics": [
+        "emails",
+        "mailpoet",
+        "newsletters",
+        "wordpress",
+        "wordpress-plugin"
+      ]
+    },
+    "pentacent/keila": {
+      "archived": false,
+      "fetchedAt": "2026-12-23T23:31:04.861Z",
+      "forks": 190,
+      "fullName": "pentacent/keila",
+      "homepage": "https://keila.io",
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-18T13:53:24Z",
+      "stars": 2281,
+      "topics": []
+    },
+    "phplist/phplist3": {
+      "archived": false,
+      "fetchedAt": "2026-12-23T23:31:05.035Z",
+      "forks": 288,
+      "fullName": "phpList/phplist3",
+      "homepage": "https://www.phplist.org",
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-17T19:32:27Z",
+      "stars": 885,
+      "topics": [
+        "amazon-ses",
+        "bounce-messages",
+        "digital-marketing",
+        "email-attachments",
+        "email-campaigns",
+        "email-marketing",
+        "email-marketing-campaigns",
+        "marketing-api",
+        "marketing-emails",
+        "marketing-statistics",
+        "marketing-tools",
+        "newsletter",
+        "newsletter-api",
+        "newsletter-mail",
+        "newsletter-management",
+        "newsletters",
+        "phplist",
+        "transactional-emails"
+      ]
+    },
+    "tryghost/ghost": {
+      "archived": false,
+      "fetchedAt": "2026-12-23T23:31:05.207Z",
+      "forks": 12105,
+      "fullName": "TryGhost/Ghost",
+      "homepage": "https://ghost.org",
+      "license": "MIT",
+      "pushedAt": "2026-12-23T23:23:46Z",
+      "stars": 56086,
+      "topics": [
+        "blogging",
+        "cms",
+        "ghost",
+        "javascript",
+        "journalism",
+        "nodejs",
+        "publishing",
+        "web-application"
+      ]
+    },
+    "useplunk/plunk": {
+      "archived": false,
+      "fetchedAt": "2026-12-23T23:31:05.372Z",
+      "forks": 449,
+      "fullName": "useplunk/plunk",
+      "homepage": "https://www.useplunk.com",
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-23T15:28:37Z",
+      "stars": 5686,
+      "topics": []
+    }
+  },
+  "updatedAt": "2026-12-23T23:31:05.372Z"
+}
