@@ -1,0 +1,55 @@
+repo: KDE/kdenlive
+slug: kdenlive
+name: Kdenlive
+summary: A full-featured video editor for larger projects, with many tracks, titles and effects. Free on Windows, Mac and Linux.
+description: |-
+  Kdenlive is a multi-track video editor made by the KDE community, a long-running volunteer software group. You arrange video, sound, titles and effects on a timeline and export a finished file.
+
+  It offers more tools than the simplest editors, and suits longer or more involved projects.
+useCases:
+  - edit-video-and-audio
+goodFor:
+  - Longer videos with many clips and layers
+  - People ready to outgrow a simple editor
+  - Linux users, since it is made by a major Linux software community
+skipIf:
+  - You want the gentlest possible start
+  - Your Mac runs a version of macOS older than 14.4
+  - Your computer is low on memory
+catch: >-
+  It has more to learn than the simpler editors. On a Mac it needs macOS 14.4 or newer,
+  according to the download page.
+setupLevel: easy
+setupNotes: |-
+  Download the installer for your system from the project's website and run it. On Windows there is also a standalone version that needs no installation.
+costNotes: |-
+  Free. The project asks for donations.
+
+  According to the project's docs, you need 4 processor cores and 8 GB of memory for HD video, and more for 4K.
+platforms:
+  - mac
+  - windows
+  - linux
+replaces:
+  - name: Adobe Premiere Pro
+    difference: Free and community-run, with no cloud storage or team features.
+  - name: Final Cut Pro
+    difference: Free and works on Windows and Linux as well as Mac.
+licenseSummary: >-
+  GPL version 3. You may use it freely, including for business. If you share a changed
+  version, you must share your changes too. The Kdenlive name and logo are trademarks of KDE.
+isOpenSource: true
+commercialUse: yes
+starsNote: >-
+  Kdenlive is developed on KDE's own site, and the GitHub page is only a read-only copy.
+  Its star count understates how widely it is used.
+firstStep:
+  label: Download Kdenlive
+  url: https://kdenlive.org/download/
+sources:
+  - https://github.com/KDE/kdenlive
+  - https://github.com/KDE/kdenlive/blob/master/COPYING
+  - https://invent.kde.org/multimedia/kdenlive
+  - https://kdenlive.org/download/
+lastChecked: 2026-12-23
+status: draft

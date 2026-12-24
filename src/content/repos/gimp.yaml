@@ -1,0 +1,51 @@
+repo: GNOME/gimp
+slug: gimp
+name: GIMP
+summary: A full photo and image editor with layers, retouching and colour tools. Free on Windows, Mac and Linux.
+description: |-
+  GIMP is a general image editor for photos and graphics. It has layers (separate sheets stacked on top of each other), selection tools, retouching, colour correction and text, and it saves to all the common image formats.
+
+  It is the long-established free program for the kind of work people usually do in Photoshop.
+useCases:
+  - create-and-edit-images
+goodFor:
+  - Retouching and correcting photos
+  - Making graphics for a website or social media from scratch
+  - People willing to learn a capable tool properly
+skipIf:
+  - You want something you can use well in the first ten minutes
+  - You want ready-made templates
+  - You only need to crop or resize a picture now and then
+catch: >-
+  It works differently from Photoshop and takes time to learn. Download it only from
+  gimp.org. The project warns that Mac App Store listings are not made by the GIMP team.
+setupLevel: easy
+setupNotes: |-
+  Download the installer for your system from the project's website and run it. There are downloads for Windows, Mac and Linux.
+costNotes: |-
+  Free from the project's website.
+platforms:
+  - mac
+  - windows
+  - linux
+replaces:
+  - name: Adobe Photoshop
+    difference: Free with no subscription, but it works differently and has a steeper start.
+licenseSummary: >-
+  GPL version 3. You may use it freely, including for business. If you share a changed
+  version, you must share your changes too.
+isOpenSource: true
+commercialUse: yes
+starsNote: >-
+  GIMP is developed on the GNOME project's own site, and the GitHub page is only a
+  read-only copy. Its star count understates how widely it is used.
+firstStep:
+  label: Download GIMP
+  url: https://www.gimp.org/downloads/
+sources:
+  - https://github.com/GNOME/gimp
+  - https://github.com/GNOME/gimp/blob/master/LICENSE
+  - https://github.com/GNOME/gimp/blob/master/COPYING
+  - https://www.gimp.org/downloads/
+lastChecked: 2026-12-23
+status: draft

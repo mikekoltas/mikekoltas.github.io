@@ -19,11 +19,13 @@ const { useCase } = Astro.props;
 const { tools, startHereTool } = useCase;
 const platforms = PLATFORMS.filter((p) => tools.some((t) => t.platforms.includes(p)));
 const toolWord = tools.length === 1 ? 'tool' : 'tools';
+// Say "open source" only when every tool in the list really is.
+const kind = tools.every((t) => t.isOpenSource) ? 'open source ' : '';
 ---
 
 <BaseLayout
-  title={`${useCase.title}: open source tools ranked by stars`}
-  description={`${tools.length} open source ${toolWord} to ${useCase.title.toLowerCase()}, ranked by GitHub stars, with setup difficulty, real costs and the main catch for each.`}
+  title={`${useCase.title}: ${kind}tools ranked by stars`}
+  description={`${tools.length} ${kind}${toolWord} to ${useCase.title.toLowerCase()}, ranked by GitHub stars, with setup difficulty, real costs and the main catch for each.`}
 >
   <p class="eyebrow"><a href="/#jobs" class="text-muted">Jobs</a></p>
   <h1 class="mt-2 text-[2.3rem] sm:text-5xl">{useCase.title}</h1>

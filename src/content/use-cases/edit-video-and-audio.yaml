@@ -1,0 +1,16 @@
+slug: edit-video-and-audio
+title: Edit video and audio
+order: 1
+intro: >-
+  These are programs you install on your own computer to cut, arrange, record, convert
+  or transcribe video and sound. None needs an account or a subscription.
+howToChoose: |-
+  Start with the job, because these tools do different things. Three of them are full video editors, where you arrange clips on a timeline (a strip showing your video from start to end). One only cuts and joins. One only converts files and makes them smaller. One edits sound, one records your screen, and one turns speech into text.
+
+  Then check your computer. Video work is demanding. Each tool's page gives the memory and other hardware its makers ask for, and some need a recent version of Windows or macOS.
+
+  Several of these are also sold in app stores. Those are the same programs, and the price supports the project. The free downloads come from the project's own website.
+startHere: shotcut
+startHereReason: >-
+  Shotcut is a full video editor with one ordinary installer for Windows, Mac and Linux,
+  no account, and a plain statement from its makers that it collects no usage data.

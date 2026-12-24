@@ -1,0 +1,52 @@
+repo: OpenShot/openshot-qt
+slug: openshot
+name: OpenShot
+summary: A simpler video editor for Windows, Mac and Linux. Drag clips onto a timeline, trim, add titles and export.
+description: |-
+  OpenShot is a timeline video editor that aims to be approachable. You drag clips onto tracks, trim them, add titles, transitions and effects, and export a finished video.
+
+  It has fewer advanced tools than the bigger editors, which also means there is less to learn.
+useCases:
+  - edit-video-and-audio
+goodFor:
+  - A first video editor
+  - Simple projects such as trimming clips and adding a title
+  - Windows and Linux users, and people with Intel Macs
+skipIf:
+  - You have a newer Mac and want software built for its Apple chip
+  - You need advanced colour or sound tools
+  - You are editing long or complex projects
+catch: >-
+  The Mac download is built for older Intel Macs. According to the user guide, newer
+  Apple Silicon Macs run it through Rosetta, Apple's compatibility layer, and a native version is planned.
+setupLevel: easy
+setupNotes: |-
+  Download the installer for your system from the project's website and run it.
+
+  On a Mac with an Apple chip, macOS may ask to install Rosetta the first time. That is a normal Apple prompt.
+costNotes: |-
+  Free from the project's website. A paid version is sold in the Microsoft Store, and the download page says it helps fund development.
+platforms:
+  - mac
+  - windows
+  - linux
+replaces:
+  - name: Camtasia
+    difference: OpenShot edits video but does not record your screen.
+  - name: Adobe Premiere Pro
+    difference: Free and simpler, with far fewer advanced tools.
+licenseSummary: >-
+  GPL version 3. You may use it freely, including for business. If you share a changed
+  version, you must share your changes too.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Download OpenShot
+  url: https://www.openshot.org/download/
+sources:
+  - https://github.com/OpenShot/openshot-qt
+  - https://github.com/OpenShot/openshot-qt/blob/develop/COPYING
+  - https://www.openshot.org/download/
+  - https://cdn.openshot.org/static/files/user-guide/installation.html
+lastChecked: 2026-12-23
+status: draft

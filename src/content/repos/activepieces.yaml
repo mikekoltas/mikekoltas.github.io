@@ -1,0 +1,56 @@
+repo: activepieces/activepieces
+slug: activepieces
+name: Activepieces
+summary: Connect your apps so one event sets off actions in others, built step by step in a browser. Has a free hosted plan.
+description: |-
+  Activepieces lets you build automations in a browser. You choose a trigger, such as a new form entry, a new email or a set time, then add the steps that should follow in other apps.
+
+  It comes with ready-made connectors for many common services. The project describes itself as an open source replacement for Zapier.
+
+  You can use the project's own hosted version or run it on your own server.
+useCases:
+  - automate-repetitive-work
+goodFor:
+  - A first automation tool, with no code and nothing to install
+  - Light use that fits inside the free plan
+  - People who may want to move to their own server later
+skipIf:
+  - You run many automations and want it free, because the free plan has a monthly limit
+  - You need team features such as sign-in through your company account, which are paid
+  - An app you rely on is not among its connectors, so check first
+catch: >-
+  On the free hosted plan, automations stop running once the month's allowance is used
+  and start again the next month. Some team and security features need a paid license even on your own server.
+setupLevel: easy
+setupNotes: |-
+  We rate it "Easy" because of the official hosted version: you sign up in a browser and start building.
+
+  Running it yourself is a Technical job. The docs recommend Docker (a tool that packages software so it runs the same on any server) with two supporting database programs.
+costNotes: |-
+  When we checked on 23 December 2026, the hosted free plan was described as free forever with no card needed, and included 1,000 credits a month. According to the pricing page, one run of an automation uses one credit however many steps it has. Paid plans allow more.
+
+  If you run it yourself, there is no license fee for the core. You pay for a server.
+platforms:
+  - web
+  - self-hosted
+replaces:
+  - name: Zapier
+    difference: The core is open source and can run on your own server. It has fewer connectors than Zapier.
+  - name: Make
+    difference: The core is open source, and the hosted plan counts whole runs, not individual steps.
+licenseSummary: >-
+  Mostly MIT license, which lets you use, change and share it freely, including for
+  business. Two folders of "enterprise" code are under a separate paid license and are not open source.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Create a free Activepieces account
+  url: https://cloud.activepieces.com/sign-up
+sources:
+  - https://github.com/activepieces/activepieces
+  - https://github.com/activepieces/activepieces/blob/main/LICENSE
+  - https://github.com/activepieces/activepieces/blob/main/packages/ee/LICENSE
+  - https://www.activepieces.com/pricing
+  - https://www.activepieces.com/docs/install/overview
+lastChecked: 2026-12-23
+status: draft

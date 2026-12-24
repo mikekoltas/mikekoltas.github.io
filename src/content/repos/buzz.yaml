@@ -1,0 +1,54 @@
+repo: chidiwilliams/buzz
+slug: buzz
+name: Buzz
+summary: Turn speech in audio and video files into text or subtitles on your own computer, with no fee per minute.
+description: |-
+  Buzz transcribes speech. You give it an audio or video file, or speak into your microphone, and it produces text. It can save plain text or subtitle files, and can translate.
+
+  The work happens on your own computer using a speech recognition model (the trained file that does the recognising), so your recordings are not uploaded.
+useCases:
+  - edit-video-and-audio
+goodFor:
+  - Making subtitles or captions for your videos
+  - Transcribing interviews and podcasts without a per-minute fee
+  - Recordings you would rather not upload to a service
+skipIf:
+  - You want live transcription of online meetings with a bot that joins the call
+  - Your computer is slow, because transcription will take a long time
+  - You are uncomfortable clicking past a security warning to install software
+catch: >-
+  The Windows download is very large and unsigned, so Windows shows a warning during
+  install. You also have to choose a speech model, and speed depends on your computer.
+setupLevel: medium
+setupNotes: |-
+  You download an installer for your system. According to the project's docs, the Windows app is not signed, so you will see a warning and need to choose "More info" and then "Run anyway".
+
+  Inside the app you then pick and download a speech model before your first transcription. That is why we rate it "Medium".
+costNotes: |-
+  Free. It can optionally send audio to a paid online service using your own account, but that is off unless you set it up.
+
+  Transcription is heavy work. The project's FAQ says it needs a large amount of computing power, and one of its faster options wants a graphics card with at least 6 GB of memory.
+platforms:
+  - mac
+  - windows
+  - linux
+replaces:
+  - name: Otter.ai
+    difference: Buzz works on files on your own computer. It has no meeting bot and no shared workspace.
+  - name: Descript
+    difference: Buzz only transcribes. It cannot edit video by editing the text.
+licenseSummary: >-
+  MIT license. You may use, change and share it freely, including for business.
+  Some optional speech models it can download have their own, stricter licenses.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Read the install guide
+  url: https://chidiwilliams.github.io/buzz/docs/installation
+sources:
+  - https://github.com/chidiwilliams/buzz
+  - https://github.com/chidiwilliams/buzz/blob/main/LICENSE
+  - https://chidiwilliams.github.io/buzz/docs/installation
+  - https://chidiwilliams.github.io/buzz/docs/faq
+lastChecked: 2026-12-23
+status: draft

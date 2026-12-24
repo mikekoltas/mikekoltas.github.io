@@ -1,0 +1,17 @@
+slug: automate-repetitive-work
+title: Automate repetitive work
+order: 4
+intro: >-
+  These tools do routine tasks for you. Most connect your apps, so that something
+  happening in one, such as a new order or form entry, sets off an action in another.
+  One watches web pages and tells you when they change.
+howToChoose: |-
+  Start with who runs it. Three of these have a hosted version you use in a browser, run by the project itself. The other two have to be installed on a computer or server that stays switched on, which starts at the command line.
+
+  Then check the license, because this is where it matters most. One very popular tool here is not open source: you may use it inside your own business, but there are limits on offering it to clients. Its page explains them.
+
+  Last, look at how you are charged. Hosted plans usually count "runs", meaning each time an automation fires. A plan that looks free can stop working partway through the month once its runs are used up.
+startHere: activepieces
+startHereReason: >-
+  Activepieces has a free hosted plan you can start in a browser without a card,
+  and you build automations step by step without writing code.

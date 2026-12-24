@@ -1,0 +1,50 @@
+repo: huginn/huginn
+slug: huginn
+name: Huginn
+summary: Set up small "agents" that watch websites, feeds and inboxes and act on what they find. Runs only on your own server.
+description: |-
+  Huginn lets you create agents, each with one job. An agent might watch a web page, read a news feed or check a mailbox. Others filter what comes in, or send you an email or a daily summary.
+
+  Agents pass what they find to each other, so you can chain them together. The project describes itself as a version of IFTTT or Zapier that you run on your own server.
+
+  You set up each agent by filling in a form with options written in JSON, a structured text format.
+useCases:
+  - automate-repetitive-work
+goodFor:
+  - Technical users who want full control and to keep their data
+  - Monitoring and daily digest tasks
+  - People who already run their own server
+skipIf:
+  - You want a drag-and-drop builder
+  - You want a hosted version, because there is none
+  - You are not comfortable with servers and structured text settings
+catch: >-
+  There is no hosted version and no visual builder. You run it on a server, and set up
+  each agent by editing structured text.
+setupLevel: technical
+setupNotes: |-
+  The documented way to install it is Docker (a tool that packages software so it runs the same on any server), together with a database for regular use. All of this uses the command line.
+
+  The project's README says it is maintained by one person in their spare time.
+costNotes: |-
+  The software has no license fee. You need a server that stays on, with a database. The project publishes no prices because those come from other companies.
+platforms:
+  - self-hosted
+replaces:
+  - name: IFTTT
+    difference: Huginn runs on your own server and keeps your data there, but is far more hands-on.
+  - name: Zapier
+    difference: Huginn is free to run yourself, with no visual builder and no hosted version.
+licenseSummary: >-
+  MIT license. You may use, change and share it freely, including for business.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Read the novice setup guide
+  url: https://github.com/huginn/huginn/wiki/Novice-setup-guide
+sources:
+  - https://github.com/huginn/huginn
+  - https://github.com/huginn/huginn/blob/master/LICENSE
+  - https://github.com/huginn/huginn/blob/master/doc/docker/install.md
+lastChecked: 2026-12-23
+status: draft

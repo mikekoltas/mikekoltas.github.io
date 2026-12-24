@@ -1,0 +1,56 @@
+repo: Mintplex-Labs/anything-llm
+slug: anythingllm
+name: AnythingLLM
+summary: Chat with an AI on your own computer and ask it questions about your own documents. Installs like a normal app.
+description: |-
+  AnythingLLM is a desktop app for chatting with an AI model and asking questions about your own files, such as PDFs and Word documents.
+
+  It includes what it needs to run models on your computer. It can also connect to other tools on this page, or to online AI services if you choose.
+
+  The company behind it also sells a hosted version.
+useCases:
+  - run-ai-privately
+goodFor:
+  - Asking questions about your own documents privately
+  - People with Intel Macs, which it supports
+  - One install with nothing else to set up
+skipIf:
+  - You want no usage data sent at all without changing a setting
+  - Your computer has less than 16 GB of memory
+  - You want every part of what you install to be under an open source license
+catch: >-
+  Anonymous usage tracking is on until you switch it off in the settings. The desktop
+  installer also comes under its own terms of use, which are stricter than the open source license on the code.
+setupLevel: easy
+setupNotes: |-
+  Download the installer for your system from the project's website and run it. No account is needed.
+costNotes: |-
+  The desktop app is free. A paid hosted version is sold separately.
+
+  According to the docs, the recommended computer has 16 GB of memory and an 8-core processor. On Windows a graphics card is recommended.
+platforms:
+  - mac
+  - windows
+  - linux
+  - self-hosted
+replaces:
+  - name: ChatGPT Plus
+    difference: It can answer questions about your files without uploading them, but quality depends on the model your computer can run.
+licenseSummary: >-
+  The code on GitHub is under the MIT license, which allows free use, including for
+  business. The ready-made desktop app has separate terms: you may use it for personal
+  and internal business purposes, but not change it.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Download AnythingLLM
+  url: https://anythingllm.com/download
+sources:
+  - https://github.com/Mintplex-Labs/anything-llm
+  - https://github.com/Mintplex-Labs/anything-llm/blob/master/LICENSE
+  - https://anythingllm.com/download
+  - https://docs.anythingllm.com/installation-desktop/terms
+  - https://docs.anythingllm.com/installation-desktop/privacy
+  - https://docs.anythingllm.com/installation-desktop/system-requirements
+lastChecked: 2026-12-23
+status: draft

@@ -1,0 +1,56 @@
+repo: KDE/krita
+slug: krita
+name: Krita
+summary: A painting and illustration program with brushes, layers and basic animation, made for drawing with a tablet or mouse.
+description: |-
+  Krita is a program for digital painting and illustration. It has a large set of brushes, layers, selection tools and filters, and can make simple frame-by-frame animation.
+
+  It is built for drawing. It can do general image editing too, but that is not its main purpose.
+
+  It is made by the KDE community, a long-running volunteer software group.
+useCases:
+  - create-and-edit-images
+goodFor:
+  - Illustration, concept art and comics
+  - Drawing with a graphics tablet
+  - Artists who want a free painting program on a computer
+skipIf:
+  - You mainly edit photos
+  - You want to draw on an iPad, which it does not support
+  - You need page layout or lots of text
+catch: >-
+  It is a painting tool first, so it is weaker at photo retouching and text. The
+  download page says iPads and iPhones are not supported.
+setupLevel: easy
+setupNotes: |-
+  Download the installer for your system from the project's website and run it. There are downloads for Windows, Mac and Linux.
+costNotes: |-
+  Free from the project's website. Paid versions are sold in several app stores. The download page describes them as the same program, with automatic updates, where the money supports development.
+
+  According to the project's site, it needs at least 4 GB of memory, with 16 GB recommended.
+platforms:
+  - mac
+  - windows
+  - linux
+  - android
+replaces:
+  - name: Adobe Photoshop
+    difference: Krita is built for painting and illustration, and is weaker for editing photos.
+licenseSummary: >-
+  GPL version 3. You may use it freely, including for business. If you share a changed
+  version, you must share your changes too.
+isOpenSource: true
+commercialUse: yes
+starsNote: >-
+  Krita is developed on KDE's own site, and its README says the GitHub page is only a
+  mirror. Its star count understates how widely it is used.
+firstStep:
+  label: Download Krita
+  url: https://krita.org/en/download/
+sources:
+  - https://github.com/KDE/krita
+  - https://github.com/KDE/krita/blob/master/COPYING
+  - https://invent.kde.org/graphics/krita
+  - https://krita.org/en/download/
+lastChecked: 2026-12-23
+status: draft

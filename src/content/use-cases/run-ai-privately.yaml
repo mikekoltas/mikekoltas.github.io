@@ -1,0 +1,17 @@
+slug: run-ai-privately
+title: Run AI privately on your own computer
+order: 5
+intro: >-
+  These tools let you chat with an AI that runs on your own computer, so what you type
+  does not have to leave it. You download an AI model, which is a large file, and the
+  tool runs it for you.
+howToChoose: |-
+  Start with your computer. A model that runs on your own machine is limited by its memory. The projects' own guidance is that 8 GB of memory only suits small, weaker models, and 16 GB is a more comfortable start. Expect answers to be less capable than the big paid services.
+
+  Then check what stays private. Several of these tools can also connect to online AI services. When you use those, your text is sent to that service. Each tool's page says what leaves your computer by default.
+
+  Last, look at whether the tool is complete. Some include everything: the chat window and the part that runs the model. Others are only one half and need a second program.
+startHere: jan
+startHereReason: >-
+  Jan installs like a normal app, includes its own chat window and model downloader,
+  and its docs say it collects no data unless you agree.

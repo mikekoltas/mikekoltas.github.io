@@ -1,9 +1,78 @@
 {
+  "activepieces/activepieces": {
+    "2026-12-23": 26270
+  },
+  "audacity/audacity": {
+    "2026-12-23": 19433
+  },
+  "chidiwilliams/buzz": {
+    "2026-12-23": 23626
+  },
+  "comfy-org/comfyui": {
+    "2026-12-23": 152711
+  },
+  "dgtlmoon/changedetection.io": {
+    "2026-12-23": 36610
+  },
+  "excalidraw/excalidraw": {
+    "2026-12-23": 137949
+  },
+  "gnome/gimp": {
+    "2026-12-23": 6683
+  },
+  "handbrake/handbrake": {
+    "2026-12-23": 25523
+  },
+  "huginn/huginn": {
+    "2026-12-23": 50882
+  },
+  "janhq/jan": {
+    "2026-12-23": 46844
+  },
+  "kde/kdenlive": {
+    "2026-12-23": 6381
+  },
+  "kde/krita": {
+    "2026-12-23": 11041
+  },
   "knadh/listmonk": {
-    "2026-12-23": 24823
+    "2026-12-23": 24824
   },
   "mailpoet/mailpoet": {
     "2026-12-23": 162
+  },
+  "mifi/lossless-cut": {
+    "2026-12-23": 47483
+  },
+  "mintplex-labs/anything-llm": {
+    "2026-12-23": 69551
+  },
+  "mltframework/shotcut": {
+    "2026-12-23": 16033
+  },
+  "mudler/localai": {
+    "2026-12-23": 51107
+  },
+  "n8n-io/n8n": {
+    "2026-12-23": 215102
+  },
+  "node-red/node-red": {
+    "2026-12-23": 24019
+  },
+  "obsproject/obs-studio": {
+    "2026-12-23": 81532
+  },
+  "ollama/ollama": {
+    "2026-12-23": 191211
+  },
+  "open-webui/open-webui": {
+    "2026-12-23": 161861
+  },
+  "openshot/openshot-qt": {
+    "2026-12-23": 6976
+  },
+  "penpot/penpot": {
+    "2026-12-23": 63711
   },
   "pentacent/keila": {
     "2026-12-23": 2281
@@ -11,8 +80,14 @@
   "phplist/phplist3": {
     "2026-12-23": 885
   },
+  "pintaproject/pinta": {
+    "2026-12-23": 4206
+  },
   "tryghost/ghost": {
     "2026-12-23": 56086
+  },
+  "upscayl/upscayl": {
+    "2026-12-23": 54800
   },
   "useplunk/plunk": {
     "2026-12-23": 5686

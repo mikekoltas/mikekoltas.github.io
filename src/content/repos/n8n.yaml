@@ -1,0 +1,58 @@
+repo: n8n-io/n8n
+slug: n8n
+name: n8n
+summary: Build complex automations between apps on a visual canvas. Popular and capable, but its license is not open source.
+description: |-
+  n8n lets you connect "nodes" on a canvas to build workflows. A node can be an app, a decision, a piece of code or an AI step. Workflows run when something happens or on a schedule.
+
+  It handles simple jobs, such as copying data between two apps, but it is built for complicated ones with branches and custom logic.
+
+  You can read and run the code yourself, but n8n is not open source. Its makers say so in their own docs and call it "fair-code".
+useCases:
+  - automate-repetitive-work
+goodFor:
+  - Complicated automations with many steps and conditions
+  - Using it inside your own business
+  - People willing to learn a more involved tool
+skipIf:
+  - You want software that is open source
+  - You plan to host it for clients and let them build their own workflows, which the license does not allow
+  - You want a free hosted plan
+catch: >-
+  It is not open source. You may use it for your own business, but the license limits
+  offering it to others. The hosted version is paid after a trial, and the free route means running Docker yourself.
+setupLevel: easy
+setupNotes: |-
+  We rate it "Easy" because of n8n Cloud, the official hosted version, which you use in a browser. It is a paid subscription with a free trial.
+
+  Running it yourself is a Technical job. The official route needs Docker (a tool that packages software so it runs the same on any server) and the command line.
+costNotes: |-
+  When we checked on 23 December 2026, n8n Cloud's Starter plan was shown at 20 euros a month when billed yearly. Plans are priced by how many times your workflows run. See the pricing page for current figures.
+
+  If you run it yourself, the Community Edition has no license fee. You pay for a server or use a computer that stays on.
+platforms:
+  - web
+  - self-hosted
+replaces:
+  - name: Zapier
+    difference: n8n can be run on your own server and counts whole workflow runs, but it is harder to learn and is not open source.
+  - name: Make
+    difference: n8n can be run on your own server, but it is not open source.
+licenseSummary: >-
+  Sustainable Use License, written by n8n. You may use and change it for your own
+  internal business purposes or for personal use. You may not sell it or host it as a
+  service for others to build on. Some features need a separate paid enterprise license.
+isOpenSource: false
+commercialUse: limited
+firstStep:
+  label: Start an n8n Cloud trial
+  url: https://app.n8n.cloud/register
+sources:
+  - https://github.com/n8n-io/n8n
+  - https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+  - https://github.com/n8n-io/n8n/blob/master/LICENSE_EE.md
+  - https://docs.n8n.io/sustainable-use-license/
+  - https://n8n.io/pricing/
+  - https://docs.n8n.io/hosting/
+lastChecked: 2026-12-23
+status: draft

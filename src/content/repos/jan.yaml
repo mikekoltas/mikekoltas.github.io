@@ -1,0 +1,54 @@
+repo: janhq/jan
+slug: jan
+name: Jan
+summary: A chat app that downloads AI models and runs them on your own computer. Installs like a normal app.
+description: |-
+  Jan is a desktop chat app. It has a built-in list of AI models you can download, and it runs them on your own computer, so your conversations stay there.
+
+  It keeps your chat history and lets you set up assistants with their own instructions.
+
+  You can also connect it to online AI services by adding your own account key. The project's docs point out that those services need to see your messages to work.
+useCases:
+  - run-ai-privately
+goodFor:
+  - A first try at running AI on your own computer
+  - Writing and brainstorming you would rather keep private
+  - People who want one app with nothing else to install
+skipIf:
+  - You have an Intel Mac, which is no longer supported
+  - Your computer has 8 GB of memory or less and you expect strong answers
+  - You want the quality of the big paid AI services
+catch: >-
+  It does not run on Intel Macs, according to the project's docs. With 8 GB of memory
+  only small, weaker models fit comfortably.
+setupLevel: easy
+setupNotes: |-
+  Download the installer for your system from the project's website and run it. Then pick a model inside the app and wait for it to download.
+costNotes: |-
+  Free. We found no paid plan.
+
+  The cost is your computer. According to the docs, on a Mac you need an Apple chip, and 16 GB of memory is the comfortable starting point. On Windows the docs ask for at least 8 GB, with 16 GB recommended. Allow 10 GB or more of free disk space.
+platforms:
+  - mac
+  - windows
+  - linux
+replaces:
+  - name: ChatGPT Plus
+    difference: Jan runs on your own computer for free, but the models are less capable and their speed depends on your hardware.
+licenseSummary: >-
+  Apache license version 2, with a request for attribution. You may use, change and
+  share it freely, including for business. The AI models you download have their own licenses.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Download Jan
+  url: https://jan.ai/download
+sources:
+  - https://github.com/janhq/jan
+  - https://github.com/janhq/jan/blob/main/LICENSE
+  - https://jan.ai/download
+  - https://docs.jan.ai/desktop/install/mac
+  - https://docs.jan.ai/desktop/install/windows
+  - https://docs.jan.ai/desktop/privacy
+lastChecked: 2026-12-23
+status: draft

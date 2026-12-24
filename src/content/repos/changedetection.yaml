@@ -1,0 +1,53 @@
+repo: dgtlmoon/changedetection.io
+slug: changedetection
+name: changedetection.io
+summary: Watch web pages and get an alert when something changes, such as a price, a stock level or a piece of text.
+description: |-
+  changedetection.io checks web pages for you on a schedule and tells you when they change. You give it the page addresses, and it can alert you by email or through many chat and messaging apps.
+
+  You can limit a watch to one part of a page, and set conditions, such as only alerting when a price drops below a figure.
+
+  The project sells a hosted version, and you can also run it yourself.
+useCases:
+  - automate-repetitive-work
+goodFor:
+  - Watching competitor prices or product pages
+  - Knowing when something comes back into stock
+  - Spotting changes to pages you depend on, such as terms or listings
+skipIf:
+  - You want to move data between apps, because this only watches and alerts
+  - You want a free hosted plan
+  - You need to monitor pages in ways the site's owner does not allow
+catch: >-
+  It only watches pages and sends alerts. The hosted version is paid, and the free
+  route means installing it with Docker or Python on a computer that stays on.
+setupLevel: easy
+setupNotes: |-
+  We rate it "Easy" because of the official hosted version: you subscribe and get a login to use in a browser.
+
+  Running it yourself is a Technical job that uses Docker or the Python programming tools on the command line.
+costNotes: |-
+  When we checked on 23 December 2026, the hosted version cost 8.99 US dollars a month and included up to 5,000 page watches. We found no free hosted plan.
+
+  If you run it yourself, there is no license fee. You need a computer or server that stays switched on.
+platforms:
+  - web
+  - self-hosted
+replaces:
+  - name: Visualping
+    difference: It can be run free on your own computer, and the hosted version is one flat price.
+licenseSummary: >-
+  Apache license version 2. You may use, change and share it freely, including for
+  business. The project's name and logo are not covered, so you may not reuse them.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: See the hosted plan on changedetection.io
+  url: https://changedetection.io/
+sources:
+  - https://github.com/dgtlmoon/changedetection.io
+  - https://github.com/dgtlmoon/changedetection.io/blob/master/LICENSE
+  - https://github.com/dgtlmoon/changedetection.io/blob/master/NOTICE
+  - https://changedetection.io/
+lastChecked: 2026-12-23
+status: draft

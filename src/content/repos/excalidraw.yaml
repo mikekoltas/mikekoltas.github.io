@@ -1,0 +1,47 @@
+repo: excalidraw/excalidraw
+slug: excalidraw
+name: Excalidraw
+summary: A whiteboard in your browser for sketching diagrams and flowcharts in a hand-drawn style. No account needed.
+description: |-
+  Excalidraw is a drawing board that opens in a web browser. You sketch boxes, arrows and text to make diagrams, flowcharts and rough page layouts, all in a hand-drawn style.
+
+  You can share a link so other people draw with you at the same time, and save your work as a picture.
+
+  It is for diagrams and sketches. It does not edit photos.
+useCases:
+  - create-and-edit-images
+goodFor:
+  - Explaining an idea or process with a quick diagram
+  - Planning a page, funnel or course outline
+  - Sketching together with a client on a call
+skipIf:
+  - You want to edit photos
+  - You want polished, exact graphics, since the sketchy look is the point
+  - You need many boards saved online without paying
+catch: >-
+  The free version keeps your drawing in your browser, not in an online account.
+  Saving to the cloud and keeping many boards organised are part of the paid plan.
+setupLevel: easy
+setupNotes: |-
+  Open excalidraw.com in a web browser and start drawing. There is nothing to install and no account to create.
+costNotes: |-
+  The editor is free. When we checked on 23 December 2026, the paid plan, Excalidraw+, was shown from 6 US dollars per user a month and adds cloud saving and other features.
+platforms:
+  - web
+replaces:
+  - name: Miro
+    difference: Excalidraw is far simpler, with a hand-drawn look and many fewer templates and integrations.
+licenseSummary: >-
+  MIT license. You may use, change and share it freely, including for business.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Open Excalidraw in your browser
+  url: https://excalidraw.com/
+sources:
+  - https://github.com/excalidraw/excalidraw
+  - https://github.com/excalidraw/excalidraw/blob/master/LICENSE
+  - https://excalidraw.com/
+  - https://plus.excalidraw.com/pricing
+lastChecked: 2026-12-23
+status: draft

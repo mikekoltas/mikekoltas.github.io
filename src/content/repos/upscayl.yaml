@@ -1,0 +1,52 @@
+repo: upscayl/upscayl
+slug: upscayl
+name: Upscayl
+summary: Enlarge small or low-resolution pictures using AI on your own computer. Needs a suitable graphics card.
+description: |-
+  Upscayl makes small pictures bigger. You choose an image or a folder of images, pick a style, and it produces a larger, sharper-looking version.
+
+  It uses AI models (trained files that guess what the missing detail should look like) and runs on your own computer, so your pictures are not uploaded.
+
+  It does one job. According to its README, it will not fix a photo that is out of focus.
+useCases:
+  - create-and-edit-images
+goodFor:
+  - Enlarging old or small images for print or a website
+  - Improving low-resolution product photos or artwork
+  - Processing a whole folder of pictures at once
+skipIf:
+  - Your computer has basic built-in graphics, as many laptops do
+  - You want to fix blurry, out-of-focus photos
+  - You need clear written permission to use the results commercially
+catch: >-
+  It needs a compatible graphics card, and its README says most computers with only
+  built-in graphics will not run it. The last full release was in December 2024.
+setupLevel: easy
+setupNotes: |-
+  Download the installer for your system from the project's website and run it. According to the README, Windows and macOS may show a security warning the first time you open it.
+costNotes: |-
+  The desktop app is free. A paid version is sold in the Mac App Store, and the project also sells a separate online service called Upscayl Cloud.
+
+  The real cost may be hardware. It needs a graphics card that supports a technology called Vulkan.
+platforms:
+  - mac
+  - windows
+  - linux
+replaces:
+  - name: Topaz Gigapixel
+    difference: Upscayl is free and simpler, with fewer controls, and depends on your graphics card.
+licenseSummary: >-
+  The app is under AGPL version 3, which allows free use, including for business.
+  The AI models it comes with are made by other people and have their own licenses,
+  which the project does not clearly document. Check before using results commercially.
+isOpenSource: true
+commercialUse: check
+firstStep:
+  label: Download Upscayl
+  url: https://upscayl.org/download
+sources:
+  - https://github.com/upscayl/upscayl
+  - https://github.com/upscayl/upscayl/blob/main/LICENSE
+  - https://upscayl.org/download
+lastChecked: 2026-12-23
+status: draft

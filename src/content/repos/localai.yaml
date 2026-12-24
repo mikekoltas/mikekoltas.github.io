@@ -1,0 +1,55 @@
+repo: mudler/LocalAI
+slug: localai
+name: LocalAI
+summary: Run AI for chat, images and speech on your own machine. Capable, but aimed at technical users.
+description: |-
+  LocalAI runs AI models on your own computer or server, and has a web interface for chat, documents, images and speech.
+
+  A desktop app installs it, starts and stops it, and shows the interface in its own window.
+
+  It is built mainly for developers and teams who want other software to use the AI, so much of its documentation is technical.
+useCases:
+  - run-ai-privately
+goodFor:
+  - Technical users who want chat, image and speech tools in one place
+  - Running AI on a server for other software to use
+  - People with Apple-chip Macs or Linux
+skipIf:
+  - You want the simplest possible start
+  - You are on Windows and want a finished, stable app
+  - You have an Intel Mac
+catch: >-
+  Its interface and docs are written for technical people. The README calls the
+  Windows app experimental, and says there is no version for Intel Macs.
+setupLevel: medium
+setupNotes: |-
+  The desktop app is the easiest route. You download it, open it, and it recommends a first model to download.
+
+  We rate it "Medium" because the Windows version is labelled experimental and the settings assume some technical knowledge.
+costNotes: |-
+  Free. We found no paid plan.
+
+  According to the project's FAQ, small models need 1 to 3 GB of memory and medium ones 4 to 8 GB. The README says a graphics card is not required.
+platforms:
+  - mac
+  - linux
+  - windows
+  - self-hosted
+replaces:
+  - name: ChatGPT Plus
+    difference: It runs on your own machine and is free, but needs much more setup knowledge.
+licenseSummary: >-
+  MIT license. You may use, change and share it freely, including for business.
+  The LocalAI name and logo are not covered. The AI models you download have their own licenses.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Read the desktop app guide
+  url: https://localai.io/docs/start/install/desktop/
+sources:
+  - https://github.com/mudler/LocalAI
+  - https://github.com/mudler/LocalAI/blob/master/LICENSE
+  - https://localai.io/docs/start/install/desktop/
+  - https://localai.io/docs/reference/faq/
+lastChecked: 2026-12-23
+status: draft

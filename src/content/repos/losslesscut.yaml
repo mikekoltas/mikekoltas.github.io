@@ -1,0 +1,54 @@
+repo: mifi/lossless-cut
+slug: losslesscut
+name: LosslessCut
+summary: Cut out the good part of a long video or audio file in seconds, with no loss of quality. It trims and joins, nothing more.
+description: |-
+  LosslessCut trims and splits video and audio files without re-encoding them. Re-encoding means rebuilding the file, which is slow and lowers quality a little. Skipping it makes cuts almost instant and keeps the original quality.
+
+  It can also join files of the same type, pull out or remove the sound or subtitle tracks, and change the file type, for example from MKV to MP4.
+
+  One person maintains it.
+useCases:
+  - edit-video-and-audio
+goodFor:
+  - Cutting a highlight out of a long recording, livestream or webinar
+  - Removing the start and end of a file quickly
+  - Splitting one long file into several shorter ones
+skipIf:
+  - You need titles, transitions, cropping or volume changes
+  - You need cuts that land on an exact frame every time
+  - You are on Windows and unsettled by security warnings, unless you buy the store version
+catch: >-
+  It is not a full editor. The project's FAQ says it cannot crop, resize, add text or
+  images, fade between clips or change volume.
+setupLevel: medium
+setupNotes: |-
+  On a Mac you download and open it like a normal app.
+
+  On Windows, the free download is a compressed folder you unpack yourself, not an installer. The project's FAQ says it is not code signed, so Windows and antivirus software may warn about it. That is why we rate it "Medium".
+
+  The paid versions in the Microsoft Store and Mac App Store install like any store app.
+costNotes: |-
+  Free from the project's website and GitHub. Paid versions with the same features are sold in the Microsoft Store and the Mac App Store. Check the store for the current price.
+platforms:
+  - mac
+  - windows
+  - linux
+replaces:
+  - name: Camtasia
+    difference: LosslessCut only covers the trimming and splitting step, but does it instantly with no quality loss.
+licenseSummary: >-
+  GPL version 2. You may use it freely, including for business. If you share a changed
+  version, you must share your changes too.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Read the getting started guide
+  url: https://losslesscut.app/docs/getting-started
+sources:
+  - https://github.com/mifi/lossless-cut
+  - https://github.com/mifi/lossless-cut/blob/master/LICENSE
+  - https://losslesscut.app/docs/getting-started
+  - https://losslesscut.app/docs/faq
+lastChecked: 2026-12-23
+status: draft

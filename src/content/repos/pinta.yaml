@@ -1,0 +1,46 @@
+repo: PintaProject/Pinta
+slug: pinta
+name: Pinta
+summary: A simple paint and photo editing program for everyday jobs like cropping, resizing, drawing and adding text.
+description: |-
+  Pinta is a small image editor in the style of the Windows program Paint.NET. You can crop and resize pictures, draw, add text, adjust colours, apply effects and work with layers (separate sheets stacked on top of each other).
+
+  It has far fewer features than the big editors. For quick jobs, that makes it easier to pick up.
+useCases:
+  - create-and-edit-images
+goodFor:
+  - Quick edits such as cropping, resizing and adding text or arrows
+  - People who find the larger editors overwhelming
+  - Simple drawings and touch-ups
+skipIf:
+  - You need detailed photo retouching
+  - You work with Photoshop files
+  - You want AI features or ready-made templates
+catch: >-
+  It is deliberately basic. For detailed retouching or complex graphics you will
+  outgrow it and need one of the larger editors.
+setupLevel: easy
+setupNotes: |-
+  Download the installer for your system from the project's website and run it. There are downloads for Windows, Mac and Linux.
+costNotes: |-
+  Free. We found no paid version.
+platforms:
+  - mac
+  - windows
+  - linux
+replaces:
+  - name: Adobe Photoshop
+    difference: Pinta only covers simple edits. It is not a replacement for serious photo work.
+licenseSummary: >-
+  MIT license. You may use, change and share it freely, including for business.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Download Pinta
+  url: https://www.pinta-project.com/releases/
+sources:
+  - https://github.com/PintaProject/Pinta
+  - https://github.com/PintaProject/Pinta/blob/master/license-mit.txt
+  - https://www.pinta-project.com/releases/
+lastChecked: 2026-12-23
+status: draft

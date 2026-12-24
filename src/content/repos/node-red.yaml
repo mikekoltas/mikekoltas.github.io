@@ -1,0 +1,49 @@
+repo: node-red/node-red
+slug: node-red
+name: Node-RED
+summary: Wire together devices, online services and data in a browser-based editor. Flexible, but you install and run it yourself.
+description: |-
+  Node-RED is an editor where you connect boxes, called nodes, with wires so that data flows from an input, through some processing, to an output. An input might be a timer, an incoming message or a sensor.
+
+  It comes from the world of hardware and smart devices, and has a large library of add-on nodes made by its community. Many flows need small pieces of JavaScript code.
+
+  It is run by the OpenJS Foundation, a non-profit.
+useCases:
+  - automate-repetitive-work
+goodFor:
+  - Smart home and device automation
+  - People comfortable with a little code
+  - Running everything on your own equipment, such as a Raspberry Pi
+skipIf:
+  - You want to sign up and start in a browser
+  - You mainly want ready-made links between business apps
+  - You have never used the command line
+catch: >-
+  The project runs no hosted version, and installing it starts at the command line.
+  It is a general wiring tool, not a catalogue of ready-made app connections.
+setupLevel: technical
+setupNotes: |-
+  The official ways to install it all use the command line: installing a program called Node.js and then Node-RED itself, using Docker, or running a script on a Raspberry Pi.
+
+  Once running, you use it through a web browser. The docs list other companies that host it. We have not assessed them.
+costNotes: |-
+  The software has no license fee. You need a computer, Raspberry Pi or server that stays switched on.
+platforms:
+  - self-hosted
+replaces:
+  - name: IFTTT
+    difference: Node-RED runs on your own equipment and can do far more, but takes technical skill to set up.
+licenseSummary: >-
+  Apache license version 2. You may use, change and share it freely, including for business.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Read the getting started guide
+  url: https://nodered.org/docs/getting-started/
+sources:
+  - https://github.com/node-red/node-red
+  - https://github.com/node-red/node-red/blob/main/LICENSE
+  - https://nodered.org/docs/getting-started/
+  - https://nodered.org/docs/getting-started/local
+lastChecked: 2026-12-23
+status: draft

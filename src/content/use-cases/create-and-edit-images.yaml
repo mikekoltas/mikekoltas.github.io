@@ -1,0 +1,17 @@
+slug: create-and-edit-images
+title: Create and edit images
+order: 2
+intro: >-
+  These tools cover editing photos, painting, drawing diagrams, laying out designs,
+  enlarging small pictures and generating images with AI. Most install on your computer.
+  Two run in a web browser.
+howToChoose: |-
+  Pick by the kind of picture. Editing a photo, painting, sketching a diagram and laying out a design are different jobs, and each tool here is built for one of them. The summaries say which.
+
+  Check your computer before choosing an AI tool. The two that use AI need a capable graphics card (the part of a computer that draws images), and many basic laptops do not have one.
+
+  Do not read too much into the star counts on this page. Two of the best-known tools here are developed on other sites and only copied to GitHub, so their stars understate them. Each of those pages says so.
+startHere: pinta
+startHereReason: >-
+  Pinta is a simple program for everyday jobs like cropping, resizing and adding text,
+  with a normal installer and far fewer controls to learn than the bigger editors.

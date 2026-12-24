@@ -1,0 +1,56 @@
+repo: Comfy-Org/ComfyUI
+slug: comfyui
+name: ComfyUI
+summary: Generate and edit images with AI on your own computer by connecting building blocks. Capable, and the hardest tool here to learn.
+description: |-
+  ComfyUI makes images with AI models that run on your own computer. A model is the trained file that does the generating, and you download models separately.
+
+  You work by connecting boxes, called nodes, into a workflow, or by loading a workflow someone else has made. This gives a great deal of control and takes real effort to learn.
+
+  The company behind it also offers an installer for desktop computers and a paid online version.
+useCases:
+  - create-and-edit-images
+goodFor:
+  - People who want detailed control over AI image generation
+  - Keeping your prompts and images on your own computer
+  - Anyone with a capable graphics card and the patience to learn
+skipIf:
+  - You want to type a sentence and get a picture straight away
+  - Your computer has no dedicated graphics card
+  - You are short of disk space, since models are very large files
+catch: >-
+  It is the hardest tool on this page to learn, and needs a capable graphics card.
+  Each AI model has its own license, and some do not allow commercial use.
+setupLevel: medium
+setupNotes: |-
+  The project offers a desktop installer for Windows, Macs with Apple chips, and Linux, which it describes as one-click.
+
+  We rate it "Medium" because after installing you still have to choose and download models, which are large files, before you can make anything.
+costNotes: |-
+  The software is free. The company also sells an online version, Comfy Cloud, and some optional features call paid outside services.
+
+  The main cost is hardware. The download page says a dedicated graphics card is strongly recommended, and models take up a lot of disk space.
+platforms:
+  - mac
+  - windows
+  - linux
+  - web
+replaces:
+  - name: Midjourney
+    difference: ComfyUI runs on your own computer with no subscription, but you set up and maintain everything yourself.
+licenseSummary: >-
+  The software is under GPL version 3, which allows free use, including for business.
+  The AI models you download for it each have their own license, and some forbid
+  commercial use. Check the license of the model you use.
+isOpenSource: true
+commercialUse: check
+firstStep:
+  label: Download ComfyUI
+  url: https://www.comfy.org/download
+sources:
+  - https://github.com/Comfy-Org/ComfyUI
+  - https://github.com/Comfy-Org/ComfyUI/blob/master/LICENSE
+  - https://www.comfy.org/download
+  - https://docs.comfy.org/installation/system_requirements
+lastChecked: 2026-12-23
+status: draft

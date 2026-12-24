@@ -1,0 +1,53 @@
+repo: penpot/penpot
+slug: penpot
+name: Penpot
+summary: A design tool in your browser for laying out web pages, app screens and graphics, with a free plan.
+description: |-
+  Penpot is a design tool that runs in a web browser. You lay out screens, web pages and graphics, build reusable parts, and link screens together into a clickable mock-up.
+
+  Several people can work on the same file at once. Your files are kept in Penpot's hosted service, or on your own server if you run it yourself.
+
+  It is built for designing websites and apps. It does not edit photos.
+useCases:
+  - create-and-edit-images
+goodFor:
+  - Designing a website or app before it is built
+  - Working on designs with a developer or client
+  - Laying out graphics when you want exact control
+skipIf:
+  - You want to edit photos
+  - You want a big library of ready-made social media templates
+  - You need to work without an internet connection
+catch: >-
+  It is made for website and app design, not photo editing or template-based marketing
+  graphics. You need an account, and you work online.
+setupLevel: easy
+setupNotes: |-
+  We rate it "Easy" because of the official hosted version: you create a free account and use it in a browser.
+
+  Running it on your own server is a Technical job that uses Docker (a tool that packages software so it runs the same on any server).
+costNotes: |-
+  When we checked on 23 December 2026, the hosted Professional plan was shown at 0 US dollars per user. A paid plan was shown at 7 US dollars per editor a month. See the pricing page for the limits on the free plan.
+
+  The project's pricing page says all core features are open source, and that the Enterprise plan adds a closed security and management layer.
+platforms:
+  - web
+  - self-hosted
+replaces:
+  - name: Figma
+    difference: Penpot is open source and can run on your own server. It has a smaller library of add-ons and templates.
+licenseSummary: >-
+  Mozilla Public License version 2. You may use it freely, including for business.
+  If you change its files and share the result, you must share those changed files.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Open Penpot in your browser
+  url: https://design.penpot.app/
+sources:
+  - https://github.com/penpot/penpot
+  - https://github.com/penpot/penpot/blob/develop/LICENSE
+  - https://penpot.app/pricing
+  - https://penpot.app/self-host
+lastChecked: 2026-12-23
+status: draft

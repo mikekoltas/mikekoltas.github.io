@@ -1,0 +1,56 @@
+repo: open-webui/open-webui
+slug: open-webui
+name: Open WebUI
+summary: A ChatGPT-style chat screen for AI models you run yourself. It needs a second program to supply the models, and is not open source.
+description: |-
+  Open WebUI is a chat interface that looks and works much like ChatGPT. It runs on your own machine and you use it in a web browser.
+
+  It does not include any AI models. You connect it to another program that runs them, such as Ollama, or to an online AI service.
+
+  It suits a household or small team sharing one setup, because it supports several user accounts.
+useCases:
+  - run-ai-privately
+goodFor:
+  - A familiar chat screen on top of Ollama
+  - Sharing one private AI setup between a few people
+  - People already comfortable running Ollama
+skipIf:
+  - You want one app that does everything
+  - You want software that is open source
+  - You plan to remove its branding and offer it to more than 50 people
+catch: >-
+  It is only the chat screen, so you must also install and run something like Ollama.
+  Its license has a branding rule, so it is not open source.
+setupLevel: medium
+setupNotes: |-
+  The project's docs call Docker (a tool that packages software so it runs the same on any computer) the recommended way to install it. The project also has a desktop app.
+
+  Either way you need a second program to supply the AI models. Setting up and connecting the two is why we rate it "Medium".
+costNotes: |-
+  Free for most uses. The project sells an enterprise license, with no public price, for organisations that want to remove its branding at scale.
+
+  The hardware cost comes from the program that runs the models, not from Open WebUI.
+platforms:
+  - self-hosted
+  - mac
+  - windows
+  - linux
+replaces:
+  - name: ChatGPT Plus
+    difference: You run and maintain it yourself, and it needs a second program to supply the AI models.
+licenseSummary: >-
+  The "Open WebUI License", written by the project. You may use it, including for
+  business, but you may not remove or change the Open WebUI name and logo unless your
+  setup has 50 or fewer users in any 30 days, or you have permission or a paid license.
+isOpenSource: false
+commercialUse: limited
+firstStep:
+  label: Read the getting started guide
+  url: https://docs.openwebui.com/getting-started/
+sources:
+  - https://github.com/open-webui/open-webui
+  - https://github.com/open-webui/open-webui/blob/main/LICENSE
+  - https://docs.openwebui.com/getting-started/
+  - https://docs.openwebui.com/license/
+lastChecked: 2026-12-23
+status: draft

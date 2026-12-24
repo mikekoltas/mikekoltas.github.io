@@ -1,0 +1,55 @@
+repo: ollama/ollama
+slug: ollama
+name: Ollama
+summary: Download and run AI models on your own computer, and let other apps use them. Also offers paid online models.
+description: |-
+  Ollama downloads AI models and runs them on your computer. Many other AI apps rely on it to do that work, so it is often the first thing people install.
+
+  The Mac and Windows versions come as a normal app in which you can pick a model and chat.
+
+  Ollama also sells online models that run on its own computers. Those are a separate, paid service, and using them sends your text to Ollama.
+useCases:
+  - run-ai-privately
+goodFor:
+  - Running models locally on a Mac or Windows computer
+  - Supplying models to other apps, such as a separate chat screen
+  - People who expect to try several different models
+skipIf:
+  - You want to be sure nothing is ever sent online without changing a setting
+  - You use Linux and want to avoid the command line
+  - You want a full-featured assistant with document libraries built in
+catch: >-
+  The app mixes models that run on your computer with online ones. Online models send
+  your text to Ollama. According to the docs, switching the online features off means changing a setting.
+setupLevel: easy
+setupNotes: |-
+  On Mac and Windows, download the installer from the project's website and run it. The download page leads with commands for the command line, so look for the ordinary download.
+
+  On Linux, installing uses the command line.
+costNotes: |-
+  Running models on your own computer is free. When we checked on 23 December 2026, the paid plan for online models was shown at 20 US dollars a month.
+
+  The cost of local use is hardware and disk space. Models are large files, and bigger ones need a lot of memory.
+platforms:
+  - mac
+  - windows
+  - linux
+replaces:
+  - name: ChatGPT Plus
+    difference: Local models are free and private but less capable, and Ollama's own chat window is basic.
+licenseSummary: >-
+  MIT license. You may use, change and share it freely, including for business.
+  The AI models you download have their own licenses.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Download Ollama
+  url: https://ollama.com/download
+sources:
+  - https://github.com/ollama/ollama
+  - https://github.com/ollama/ollama/blob/main/LICENSE
+  - https://ollama.com/download
+  - https://ollama.com/pricing
+  - https://docs.ollama.com/faq
+lastChecked: 2026-12-23
+status: draft

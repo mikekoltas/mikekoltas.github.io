@@ -1,0 +1,53 @@
+repo: HandBrake/HandBrake
+slug: handbrake
+name: HandBrake
+summary: Convert a video to another format or shrink it for upload, using ready-made presets. It converts, and does not edit.
+description: |-
+  HandBrake converts video files from one format to another and makes them smaller. You open a video, pick a preset (a saved group of settings) for the device or website you have in mind, and it makes a new file.
+
+  It is a converter only. According to its docs, it does not join clips together, and it does not get around copy protection of any kind.
+useCases:
+  - edit-video-and-audio
+goodFor:
+  - Shrinking a large video so it uploads or emails more easily
+  - Converting a file that will not play on a phone, TV or website
+  - Converting many files in one go
+skipIf:
+  - You want to cut, join or edit video
+  - Your computer has less than 16 GB of memory
+  - You want to copy a protected DVD or Blu-ray, which it does not do
+catch: >-
+  It only converts. The official minimum is also high: the docs ask for 16 GB of memory
+  for HD video and 32 GB for 4K, and say less is not recommended.
+setupLevel: easy
+setupNotes: |-
+  Download the installer for your system from the project's website and run it. No account is needed.
+
+  On Windows it also needs a free Microsoft add-on called the .NET Desktop Runtime. The docs say this is installed separately.
+costNotes: |-
+  Free. The project sells no paid version.
+
+  The cost to watch is your computer. The docs list 16 GB of memory as the minimum for standard and HD video, and a fairly recent processor.
+platforms:
+  - mac
+  - windows
+  - linux
+replaces:
+  - name: Adobe Media Encoder
+    difference: HandBrake is free and only converts and compresses video files.
+licenseSummary: >-
+  GPL version 2. You may use it freely, including for business. If you share a changed
+  version, you must share your changes too.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Download HandBrake
+  url: https://handbrake.fr/downloads.php
+sources:
+  - https://github.com/HandBrake/HandBrake
+  - https://github.com/HandBrake/HandBrake/blob/master/LICENSE
+  - https://handbrake.fr/downloads.php
+  - https://handbrake.fr/docs/en/latest/technical/system-requirements.html
+  - https://handbrake.fr/docs/en/latest/introduction/about.html
+lastChecked: 2026-12-23
+status: draft

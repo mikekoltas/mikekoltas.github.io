@@ -1,0 +1,52 @@
+repo: audacity/audacity
+slug: audacity
+name: Audacity
+summary: Record and edit sound on your computer. Cut, clean up and export audio for podcasts, voice-overs and music.
+description: |-
+  Audacity records and edits audio. You can record from a microphone, cut and rearrange sound on several tracks, apply effects such as noise reduction, and export to common audio formats.
+
+  It has been the usual free audio editor for many years. It is now owned by a company called Muse Group.
+useCases:
+  - edit-video-and-audio
+goodFor:
+  - Editing a podcast or voice-over
+  - Cleaning up a recording
+  - Converting or trimming audio files
+skipIf:
+  - You want to edit audio by editing a written transcript
+  - You need to edit video
+  - You do not want software that contacts its maker at all, unless you turn off update checks
+catch: >-
+  It edits sound only. By default it checks for updates, which the project's privacy
+  notice says sends your IP address, operating system and Audacity version. You can turn that off.
+setupLevel: easy
+setupNotes: |-
+  Download the installer for your system from the project's website and run it. No account is needed for the direct download.
+
+  The download page also promotes a separate app store called MuseHub and a cloud storage service. Both are optional.
+costNotes: |-
+  Free. The optional cloud storage service is separate, and we did not check its prices.
+platforms:
+  - mac
+  - windows
+  - linux
+replaces:
+  - name: Adobe Audition
+    difference: Free with no subscription, and a plainer interface.
+  - name: Descript
+    difference: Audacity edits the sound wave directly. It cannot edit audio by editing text.
+licenseSummary: >-
+  GPL version 3. You may use it freely, including for business. If you share a changed
+  version, you must share your changes too.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Download Audacity
+  url: https://www.audacityteam.org/download/
+sources:
+  - https://github.com/audacity/audacity
+  - https://github.com/audacity/audacity/blob/master/LICENSE.txt
+  - https://www.audacityteam.org/download/
+  - https://www.audacityteam.org/legal/privacy-notice/
+lastChecked: 2026-12-23
+status: draft

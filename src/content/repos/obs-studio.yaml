@@ -1,0 +1,59 @@
+repo: obsproject/obs-studio
+slug: obs-studio
+name: OBS Studio
+summary: Record your screen, webcam and microphone, or broadcast live. It records and streams, and does not edit.
+description: |-
+  OBS Studio records what is on your screen along with your webcam and microphone, and can broadcast live to streaming services.
+
+  You build "scenes" out of sources, such as a screen, a camera or an image, and switch between them while recording. People use it for tutorials, course videos, webinars and livestreams.
+
+  It does not edit. You record in OBS and edit the result in another program.
+useCases:
+  - edit-video-and-audio
+goodFor:
+  - Recording tutorials, demos and course lessons
+  - Livestreaming
+  - Showing your screen and your face in the same recording
+skipIf:
+  - You want to press one button and record with no setup
+  - You need to edit the recording in the same program
+  - You want a hosted studio where guests join by link
+catch: >-
+  It needs setting up before your first recording. You have to add your screen, camera
+  and microphone as sources, which is not obvious to a first-timer.
+setupLevel: medium
+setupNotes: |-
+  Installing is simple: download the installer from the project's website and run it.
+
+  We rate it "Medium" because you then have to configure scenes and sources before you can record. The project has a quick start guide and a setup wizard to help.
+costNotes: |-
+  Free. It is also listed free in the Microsoft Store and on Steam.
+
+  It needs a reasonably modern graphics card. The project's requirements page gives the details.
+platforms:
+  - mac
+  - windows
+  - linux
+replaces:
+  - name: Camtasia
+    difference: OBS only records and streams. You need a separate editor afterwards.
+  - name: Loom
+    difference: Recordings stay on your computer. There is no instant share link.
+  - name: StreamYard
+    difference: OBS runs on your own computer. Guests cannot join through a browser link.
+licenseSummary: >-
+  GPL version 2. You may use it freely, including for business. If you share a changed
+  version, you must share your changes too. The OBS name and logo are trademarks.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Download OBS Studio
+  url: https://obsproject.com/download
+sources:
+  - https://github.com/obsproject/obs-studio
+  - https://github.com/obsproject/obs-studio/blob/master/COPYING
+  - https://obsproject.com/download
+  - https://obsproject.com/kb/quick-start-guide
+  - https://obsproject.com/kb/system-requirements
+lastChecked: 2026-12-23
+status: draft

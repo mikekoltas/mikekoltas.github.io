@@ -1,0 +1,52 @@
+repo: mltframework/shotcut
+slug: shotcut
+name: Shotcut
+summary: A full video editor for Windows, Mac and Linux. Arrange clips on a timeline, add titles and effects, and export.
+description: |-
+  Shotcut is a timeline video editor. You place video clips, sound, pictures and text on tracks, trim and arrange them, add filters and transitions, and export a finished video file.
+
+  It does not need an account. The project's FAQ says the software does not collect, store or share any personal information. The one exception it names is the version sold in the Microsoft Store.
+useCases:
+  - edit-video-and-audio
+goodFor:
+  - Editing videos for YouTube, courses or social media without a subscription
+  - People who want the same editor on Windows, Mac and Linux
+  - Anyone who would rather not create an account to edit a video
+skipIf:
+  - You want ready-made templates, stock footage or AI features built in
+  - Your computer is old or low on memory
+  - You only need to trim one clip, which a simpler tool does faster
+catch: >-
+  It is a full editor, so expect to spend time learning it. The project's FAQ says
+  slower computers need its preview scaling and proxy features to play back smoothly.
+setupLevel: easy
+setupNotes: |-
+  Download the installer for your system from the project's website and run it. There are downloads for Windows, Mac and Linux.
+costNotes: |-
+  Free from the project's website. A paid version is sold in the Microsoft Store, which the project says supports it and adds automatic updates.
+
+  According to the project's FAQ, you need 4 processor cores and 8 GB of memory for HD video, and 8 cores and 16 GB for 4K.
+platforms:
+  - mac
+  - windows
+  - linux
+replaces:
+  - name: Adobe Premiere Pro
+    difference: No subscription or account, but no built-in stock library, templates or AI tools.
+  - name: Final Cut Pro
+    difference: Free and works on Windows and Linux as well as Mac.
+licenseSummary: >-
+  GPL version 3. You may use it freely, including for business, and the project's FAQ
+  confirms commercial use is allowed. If you share a changed version, you must share your changes too.
+isOpenSource: true
+commercialUse: yes
+firstStep:
+  label: Download Shotcut
+  url: https://www.shotcut.org/download/
+sources:
+  - https://github.com/mltframework/shotcut
+  - https://github.com/mltframework/shotcut/blob/master/COPYING
+  - https://www.shotcut.org/download/
+  - https://www.shotcut.org/FAQ/
+lastChecked: 2026-12-23
+status: draft
